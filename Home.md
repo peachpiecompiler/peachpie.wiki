@@ -11,6 +11,7 @@ Welcome to the Peachpie Wiki.
 - project goals
 - compatibility matrix
 - roadmap and status
+- resources (articles, tutorials, webcasts, mentions)
 
 ## Related Projects
 
