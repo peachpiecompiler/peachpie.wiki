@@ -12,6 +12,13 @@ Welcome to the Peachpie Wiki.
 - compatibility matrix
 - roadmap and status
 
+## Related Projects
+
+- IDE
+- Phalanger
+- portable apps
+- other references
+
 # Using Peachpie
 
 - download latest runtime & compiler
