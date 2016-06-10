@@ -7,6 +7,7 @@ Welcome to the Peachpie Wiki.
 # About
 
 - what it is
+- features
 - project goals
 - compatibility matrix
 - roadmap and status
