@@ -1,0 +1,4 @@
+The library is represented by a common .NET class library (.dll file). Once the library is referenced within the compilation process, containing symbols (types and functions) become accessible to the compiled program. Once the library is reference, it has to be distributed together with the compiled program. There are two types of libraries:
+
+1. **Standard .NET class library** - its public types become available to the runtime and can be used as PHP classes.
+2. **Extension library** is a .NET class library containing special assembly attribute [assembly: Pchp.Core.PhpExtension]. This tells the compiler to use public static methods as PHP functions, public enums as global constants and provides extension points to perform additional steps during application startup and request start and end.

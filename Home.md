@@ -46,9 +46,9 @@ Welcome to the Peachpie Wiki.
 # Architecture
 
 The project consists of three main components:
-* [[**The compiler**|architecture/compiler]] process source code, performs analysis steps and generates .NET assemblies (.dll or .exe).
-* [[**The runtime**|architecture/runtime]] is supporting library providing functionality needed for running generated assemblies and providing PHP runtime context API.
-* [[**Libraries**|architecture/libraries]] contain definitions of functions, constants and classes available to runtime.
+* [[**The compiler**|compiler-architecture]] process source code, performs analysis steps and generates .NET assemblies (.dll or .exe).
+* [[**The runtime**|runtime-architecture]] is supporting library providing functionality needed for running generated assemblies and providing PHP runtime context API.
+* [[**Libraries**|libraries-architecture]] contain definitions of functions, constants and classes available to runtime.
 
 # Contributing
 
