@@ -13,3 +13,17 @@ Peachpie Compiler options.
 |/out|Specifies the output file name. Default is a base name of file with main class or first file.|
 |/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`. `winmdobj`, `appcontainerexe`.|
 
+Usage: `peach.exe [options] file1 file2 wildcards ...`
+
+### Example
+* Compile a console application to an executable file.
+
+`peach.exe /target:exe /out:myprogram.exe main.php src\*.php`
+
+* Compile a web application to be deployed on Web Server.
+
+`peach.exe /target:library /out:mywebapp.dll *.php`
+
+* Compile a class library to be referenced and used from a C# project.
+
+`peach.exe /target:library /out:mylibrary.dll *.php`
