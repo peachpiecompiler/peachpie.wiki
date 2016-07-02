@@ -8,7 +8,7 @@ Main { using (var ctx = Context.CreateConsole()) first_file.Main(); }
 
 ### Web Application
 
-ASP.NET pipeline | request_handler | using (var ctx = new Context()){ requested_file.Main(); }
+ASP.NET Integrated Pipeline | Pchp.Core.RequestHandler | using (var ctx = new Context()){ requested_file.Main(); }
 
 ## Pchp.Core.Context
 
