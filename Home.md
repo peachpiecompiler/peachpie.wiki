@@ -23,6 +23,7 @@ Welcome to the Peachpie Wiki.
 
 # Using Peachpie
 
+- [[Getting Started|getting-started]]
 - download latest runtime & compiler
 - building & debugging command line application
 - building & debugging web application to be hosted on a web server (Azure, IIS, Apache, ...)
