@@ -35,10 +35,11 @@ peach.exe hello.php
 This will compile listed files, the first one is chosen as the entry script. The result is a `hello.exe` file.
 
 ### 3. Run the hello world:
-Run the executable. *Note* the compiled file requires `pchpcor.dll` and `pchplib.dll`.
+Run the executable.
 ```shell
 hello.exe
 ```
+> Note, the compiled file requires `pchpcor.dll` and `pchplib.dll`.
 
 ***
 
@@ -52,7 +53,7 @@ For running peachpie compiled programs on web servers with integrated ASP.NET pi
 
 echo "Hello from Peachpie!";
 ```
-*Note* it does not have to be `index.php`. You can create as many files you want, and in a directory structure.
+> Note, it does not have to be `index.php`. You can create as many files you want, and in a directory structure.
 
 ### 2. Compile the file(s):
 ```shell
@@ -82,4 +83,4 @@ E.g. by opening the page `http://myapp.example.org/index.php`.
 
 ***
 
-Note: For the full list of `peach.exe` options, see [[peach.exe]].
+> Note, for the full list of `peach.exe` options, see [[peach.exe]].
