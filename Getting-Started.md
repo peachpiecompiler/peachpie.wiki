@@ -9,7 +9,7 @@ Peachpie consists of three components:
 
 ## Building Peachpie Compiler
 
-Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or never, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
+Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
 
 ***
 
