@@ -7,11 +7,15 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-## Building Hello World
+## Building Peachpie Compiler
 
 Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or never, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
 
-1. Create a simple PHP file named `hello.php`:
+***
+
+## Building Hello World
+
+### 1. Create a simple PHP file named `hello.php`:
 ```php
 <?php
 
@@ -24,23 +28,25 @@ class MyClass {
 echo MyClass::GetHello();
 ```
 
-2. Compile the file to an executable:
+### 2. Compile the file to an executable:
 ```shell
 peach.exe hello.php
 ```
 This will compile listed files, the first one is chosen as the entry script. The result is a `hello.exe` file.
 
-3. Run the hello world:
+### 3. Run the hello world:
 Run the executable. *Note* the compiled file requires `pchpcor.dll` and `pchplib.dll`.
 ```shell
 hello.exe
 ```
 
+***
+
 ## Running on Web Server
 
 For running peachpie compiled programs on web servers with integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to library (.dll) and deploy necessary files to web application `Bin` folder.
 
-1. Create a PHP file `index.php`:
+### 1. Create a PHP file `index.php`:
 ```php
 <?php
 
@@ -48,12 +54,12 @@ echo "Hello from Peachpie!";
 ```
 *Note* it does not have to be `index.php`. You can create as many files you want, and in a directory structure.
 
-2. Compile the file(s):
+### 2. Compile the file(s):
 ```shell
 peach.exe /target:library /out:MyApp.dll *.php
 ```
 
-3. Deploy on web server:
+### 3. Deploy on web server:
 
 a) Copy `MyApp.dll`, `pchpcor.dll`, `pchplib.dll` and `Pchp.RequestHandler.dll` to Web Application `Bin` directory.
 
@@ -71,7 +77,8 @@ b) Create `Web.Config` file in the Web Application root with the following conte
 </configuration>
 ```
 
-4. Run the web application in your browser by opening the page `http://myapp.example.org/index.php`.
+### 4. Run the web application in your browser
+E.g. by opening the page `http://myapp.example.org/index.php`.
 
 ***
 
