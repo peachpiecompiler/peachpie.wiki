@@ -12,6 +12,7 @@ Welcome to the Peachpie Wiki.
 - compatibility matrix
 - roadmap and status
 - resources (articles, tutorials, webcasts, mentions)
+- [[Peachpie Architecture]]
 
 ## Related Projects
 
@@ -43,13 +44,6 @@ Welcome to the Peachpie Wiki.
 - security
 - async
 - Unicode support
-
-# Architecture
-
-The project consists of three main components:
-* **[[The compiler|compiler-architecture]]** process source code, performs analysis steps and generates .NET assemblies (.dll or .exe).
-* **[[The runtime|runtime-architecture]]** is supporting library providing functionality needed for running generated assemblies and providing PHP runtime context API.
-* **[[Libraries|libraries-architecture]]** contain definitions of functions, constants and classes available to runtime.
 
 # Contributing
 
