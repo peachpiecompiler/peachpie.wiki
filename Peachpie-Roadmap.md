@@ -1,4 +1,4 @@
-**Compiler & Runtime**
+**PHP 7 compatible Compiler & Runtime**
 
 - [x] PHP 5.4 Parser
 - [ ] PHP 7 Parser
