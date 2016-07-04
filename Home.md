@@ -2,8 +2,6 @@ Welcome to the Peachpie Wiki.
 
 ***
 
-**The page is under construction.**
-
 # About
 
 - what it is
