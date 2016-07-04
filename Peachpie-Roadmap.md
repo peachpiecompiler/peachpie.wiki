@@ -21,7 +21,6 @@
 - [ ] Closures, Delegates
   * [ ] Lambda functions
 - [ ] Eval
-- [ ] .NET generics
 - [ ] PHP Generators
 - [x] Console Application
 - [x] Web Application
@@ -38,7 +37,7 @@
   * [ ] Reflection
   * [ ] Dynamic compilation
 
-**Packages**
+**PHP Packages**
 
 - [x] Math
 - [x] Output Buffering
@@ -54,3 +53,20 @@
 - [ ] PCRE
 - [ ] SPL
 - [ ] Reflection
+
+**Code Performance**
+
+**.NET Both-Way Interoperability**
+
+- [x] Generating portable assemblies
+- [x] Calling .NET objects from PHP
+- [ ] .NET generics
+
+**Cross Platform Apps**
+
+- [x] .NETCore, Mono, .NET 4.5 compatibility
+- [ ] Sample Apps
+
+**Web Server Integration**
+
+- [x] ASP.NET Integrated Pipeline Request Handler
