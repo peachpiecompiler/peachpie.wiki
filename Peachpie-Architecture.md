@@ -19,7 +19,7 @@ The compiler outputs portable class libraries or executables compatible with .NE
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_ns.png) *namespace* &lt;Root&gt;
   * ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) *class* **file1.php**
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) &lt;Main&gt;(Context *&lt;ctx&gt;*, PhpArray *&lt;locals&gt;*, object *$this*) : T
-    * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) **function1**(Context *&lt;ctx&gt;*, ...)
+    * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) **function1**(Context *&lt;ctx&gt;*, ...) : T
 
 > Declarations are compiled into the assembly as depicted above.
 > - Script files (**file1.php**) are represented by respective class in namespace &lt;Root&gt;. The script body is represented by static method &lt;Main&gt;.
