@@ -12,6 +12,7 @@
 - [x] Expressions (missing few operators and expressions)
 - [x] Type Hierarchy and Conversions
 - [ ] Value copying
+- [x] Value aliasing
 - [ ] Array access for strings
 - [ ] Indirect variable access
 - [ ] Indirect function call
