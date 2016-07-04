@@ -22,12 +22,25 @@ Context provides mechanism for maintaining information that is bound to current 
 
 - IStaticInit
 
-## Builtin Types
+## Type Hierarchy
 
 - PhpValue
-- PhpNumber
-- PhpArray
-- PhpAlias
+  - PhpNumber
+    - Int64
+    - Double
+  - Boolean
+  - PhpArray
+  - Object
+    - Null
+    - Delegate
+    - PhpResource
+    - class T
+  - PhpString
+    - String
+    - byte[]
+  - Void
+  - PhpAlias
+    - &PhpValue
 
 ### Conversions
 
