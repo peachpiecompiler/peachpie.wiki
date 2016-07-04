@@ -1,0 +1,54 @@
+**Compiler & Runtime**
+
+- [x] PHP 5.4 Parser
+- [ ] PHP 7 Parser
+- [x] Control Flow Graph & Code analysis
+- [x] Compiler on top of Roslyn, semantics
+- [x] Referencing .NET assemblies
+- [x] Code generation
+  * [x] Routine declaration
+  * [x] Types declaration
+  * [x] Statements compiler
+- [x] Expressions (missing few operators and expressions)
+- [ ] Value copying
+- [ ] Array access for strings
+- [ ] Indirect variable access
+- [ ] Indirect function call
+- [ ] Indirect class access
+- [ ] Variable arguments count
+- [x] Inclusions (include, require, once)
+- [ ] Traits
+- [ ] Closures, Delegates
+  * [ ] Lambda functions
+- [ ] Eval
+- [ ] .NET generics
+- [ ] PHP Generators
+- [x] Console Application
+- [x] Web Application
+- [x] Class Library
+
+**API**
+
+- [x] Context
+  * [x] Include
+  * [ ] Call function
+  * [x] Global variables
+  * [ ] Reflection
+  * [ ] Dynamic compilation
+
+**Packages**
+
+- [x] Math
+- [x] Output Buffering
+- [ ] Strings
+- [ ] Arrays
+- [ ] Streams
+- [ ] Mail
+- [ ] Hash
+- [ ] File System
+- [ ] Serialization
+- [ ] PDO
+- [ ] Misc
+- [ ] PCRE
+- [ ] SPL
+- [ ] Reflection
