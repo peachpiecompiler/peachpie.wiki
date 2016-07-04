@@ -10,6 +10,7 @@
   * [x] Types declaration
   * [x] Statements compiler
 - [x] Expressions (missing few operators and expressions)
+- [x] Type Hierarchy and Conversions
 - [ ] Value copying
 - [ ] Array access for strings
 - [ ] Indirect variable access
