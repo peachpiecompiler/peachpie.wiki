@@ -5,9 +5,9 @@ Welcome to the Peachpie Wiki.
 # About
 
 - [[Project Description]]
-- features
-- project goals
-- compatibility matrix
+- Features
+- [[Project Goals]]
+- Compatibility Matrix
 - [[Peachpie Roadmap]]
 - [[Resources]] 
 - [[Peachpie Architecture]]
