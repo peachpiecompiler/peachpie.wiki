@@ -4,7 +4,7 @@ Welcome to the Peachpie Wiki.
 
 # About
 
-- what it is
+- [[Project Description]]
 - features
 - project goals
 - compatibility matrix
