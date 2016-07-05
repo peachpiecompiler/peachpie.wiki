@@ -9,7 +9,7 @@ Welcome to the Peachpie Wiki.
 - project goals
 - compatibility matrix
 - [[Peachpie Roadmap]]
-- resources (articles, tutorials, webcasts, mentions)
+- [[Resources]] 
 - [[Peachpie Architecture]]
 
 ## Related Projects
