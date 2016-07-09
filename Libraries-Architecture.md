@@ -50,8 +50,8 @@ public static class MyFunctions {
     // declaration of a global PHP function 'mystrlen()'
     public static int mystrlen(string str) { return (str != null) ? str.Length : -1; }
 
-    // declaration of a global PHP function 'myfunction()' that requires a reference to current Pchp.Core.Context representing PHP runtime.
-    public static void mytostring(Context ctx, int count) { ctx.Echo(count); }
+    // declaration of a global PHP function 'myecho()' that requires a reference to current Pchp.Core.Context representing PHP runtime.
+    public static void myecho(Context ctx, int value) { ctx.Echo(value); }
 
     // declaration of a global PHP constant 'MYCONST'
     public const int MYCONST = 456;
@@ -64,7 +64,7 @@ public static class MyFunctions {
 ```PHP
 // Example usage in PHP:
 mystrlen("");
-mytostring(123);
+myecho(123);
 echo MYCONST;
 echo MYCONST2;
 ```
