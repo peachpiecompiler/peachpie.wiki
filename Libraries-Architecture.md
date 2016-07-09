@@ -17,7 +17,7 @@ The library is represented by a common .NET class library (.dll file). Once the 
 // Example:
 public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
     // declaration of a PHP method in C#
-    public virtual void __construct(PhpArray array = null){ ... }
+    public virtual void foo(PhpArray array = null){ ... }
 
     // declaration of a class constant in C#
     public const int A_CLASS_CONSTANT = 123;
@@ -32,6 +32,15 @@ public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
         public string ContextStaticField = "abc";
     }
 }
+```
+
+```PHP
+// Example usage in PHP:
+new ArrayIterator()->foo([]);
+echo ArrayIterator::$StaticField;
+echo ArrayIterator::$ContextStaticField;
+echo ArrayIterator::A_CLASS_CONSTANT;
+echo ArrayIterator::ContextConstant;
 ```
 
 * `public static class` represents a container containing declaration of global PHP functions and constants
@@ -50,4 +59,12 @@ public static class MyFunctions {
     // declaration of a global constant that is initialized dynamically
     public static readonly int MYCONST2 = Environment.OS.Version.Major;
 }
+```
+
+```PHP
+// Example usage in PHP:
+mystrlen("");
+mytostring(123);
+echo MYCONST;
+echo MYCONST2;
 ```
