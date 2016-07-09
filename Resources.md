@@ -8,7 +8,7 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 ## External resources
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
 * [InfoWorld article](http://www.infoworld.com/article/3043974/application-development/peachpie-compiler-aims-to-bring-php-to-net.html)
-* [Symfoni.fi article](https://www.symfony.fi/entry/exotic-php-implementations-hippyvm-jphp-tagua-vm-peachpie)
+* [Symfony.fi article](https://www.symfony.fi/entry/exotic-php-implementations-hippyvm-jphp-tagua-vm-peachpie)
 
 ## Benchmarks
 We regularly produce benchmarks to test the performance of Peachpie against that of PHP 7 and PHP 5.6. Please refer to [www.peachpie.io/benchmarks](http://www.peachpie.io/benchmarks) for an extensive list of microbenchmarks.
