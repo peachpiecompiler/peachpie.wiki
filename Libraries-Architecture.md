@@ -15,8 +15,21 @@ The library is represented by a common .NET class library (.dll file). Once the 
 * `public class` or `public interface` become available to the compiled script as a compatible PHP class or interface.
 ```CSharp
 public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
-    public virtual void __construct(PhpArray array = null){ ... } // declaration of a PHP method in C#
-    public const int A_CLASS_CONSTANT = 123; // declaration of a class constant in C#
+    // declaration of a PHP method in C#
+    public virtual void __construct(PhpArray array = null){ ... }
+
+    // declaration of a class constant in C#
+    public const int A_CLASS_CONSTANT = 123;
+
+    // declaration of application-wide static field
+    public static int StaticField;
+
+    // declaration of a container containing context-static fields and constants
+    // instance of such fields is created for every request separately and is thread-safe
+    public class _statics {
+        public readonly int ContextConstant = 789;
+        public string ContextStaticField = "abc";
+    }
 }
 ```
 
