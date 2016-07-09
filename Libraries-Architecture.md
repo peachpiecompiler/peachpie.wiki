@@ -14,6 +14,7 @@ The library is represented by a common .NET class library (.dll file). Once the 
 
 * `public class` or `public interface` become available to the compiled script as a compatible PHP class or interface even within the same namespace.
 ```CSharp
+// Example:
 public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
     // declaration of a PHP method in C#
     public virtual void __construct(PhpArray array = null){ ... }
@@ -35,6 +36,7 @@ public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
 
 * `public static class` represents a container containing declaration of global PHP functions and constants
 ```CSharp
+// Example:
 public static class MyFunctions {
     // declaration of a global PHP function 'mystrlen()'
     public static int mystrlen(string str) { return (str != null) ? str.Length : -1; }
