@@ -1,11 +1,11 @@
 The library is represented by a common .NET class library (.dll file). Once the library is referenced within the compilation process, containing symbols (types, functions and constants) become accessible to the compiled program. Once the library is referenced, it has to be distributed together with the compiled program. There are two types of libraries:
 
 1. **Standard .NET class library** - its public types become available to the runtime and can be used as PHP classes.
-2. **Extension library** is a .NET class library containing an assembly attribute [assembly: Pchp.Core.PhpExtension]. This tells the compiler to treat containing declarations differently.
+2. **Extension library** is a .NET class library containing an assembly attribute `[assembly: Pchp.Core.PhpExtension]`. This tells the compiler to treat containing declarations differently.
 
 ### Extension Library
 
-* Assembly attribute that tell the compiler to treat the assembly as an extension library.
+* Assembly attribute that tells the compiler to treat the assembly as an extension library.
 ```CSharp
 [assembly: Pchp.Core.PhpExtension] 
 ```
