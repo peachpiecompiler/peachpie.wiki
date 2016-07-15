@@ -34,7 +34,7 @@
 
 - [x] Context
   * [x] Include
-  * [ ] Call function
+  * [x] Call function
   * [x] Global variables
   * [ ] Reflection
   * [ ] Dynamic compilation
@@ -43,7 +43,7 @@
 
 - [x] Math
 - [x] Output Buffering
-- [ ] Strings
+- [x] Strings
 - [ ] Arrays
 - [ ] Streams
 - [ ] Mail
