@@ -15,7 +15,7 @@
 - [x] Value aliasing
 - [ ] Array access for strings
 - [ ] Indirect variable access
-- [ ] Indirect function call
+- [x] Indirect function call
 - [ ] Indirect class access
 - [ ] Variable arguments count
 - [x] Inclusions (include, require, once)
