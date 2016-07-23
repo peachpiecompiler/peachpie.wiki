@@ -16,7 +16,7 @@
 - [ ] Array access for strings
 - [ ] Indirect variable access
 - [x] Indirect function call
-- [ ] Indirect class access
+- [x] Indirect class access
 - [ ] Variable arguments count
 - [x] Inclusions (include, require, once)
 - [ ] Traits
@@ -35,6 +35,7 @@
 - [x] Context
   * [x] Include
   * [x] Call function
+  * [x] Class instantiation
   * [x] Global variables
   * [ ] Reflection
   * [ ] Dynamic compilation
