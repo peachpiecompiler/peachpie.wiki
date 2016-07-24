@@ -14,7 +14,7 @@
 - [ ] Value copying
 - [x] Value aliasing
 - [ ] Array access for strings
-- [ ] Indirect variable access
+- [x] Indirect variable access
 - [x] Indirect function call
 - [x] Indirect class access
 - [ ] Variable arguments count
