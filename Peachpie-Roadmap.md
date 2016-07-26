@@ -17,7 +17,7 @@
 - [x] Indirect variable access
 - [x] Indirect function call
 - [x] Indirect class access
-- [ ] Variable arguments count
+- [ ] Variable arguments (params)
 - [x] Inclusions (include, require, once)
 - [ ] Traits
 - [ ] Closures, Delegates
