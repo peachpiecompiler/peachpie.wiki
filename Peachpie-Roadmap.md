@@ -37,7 +37,7 @@
   * [x] Call function
   * [x] Class instantiation
   * [x] Global variables
-  * [ ] Reflection
+  * [x] Reflection
   * [ ] Dynamic compilation
 
 **PHP Packages**
@@ -73,3 +73,4 @@
 **Web Server Integration**
 
 - [x] ASP.NET Integrated Pipeline Request Handler
+- [ ] ASP.NET Core Request Delegate
