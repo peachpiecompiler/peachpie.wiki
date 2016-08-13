@@ -45,7 +45,7 @@
 - [x] Math
 - [x] Output Buffering
 - [x] Strings
-- [ ] Arrays
+- [x] Arrays
 - [ ] Streams
 - [ ] Mail
 - [ ] Hash
