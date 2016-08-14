@@ -32,6 +32,7 @@
 
 **API**
 
+- [x] Variables
 - [x] Context
   * [x] Include
   * [x] Call function
@@ -44,6 +45,7 @@
 
 - [x] Math
 - [x] Output Buffering
+- [x] Variables
 - [x] Strings
 - [x] Arrays
 - [ ] Streams
