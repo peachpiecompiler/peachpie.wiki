@@ -6,9 +6,13 @@ The runtime is represented with **pchplib.dll** library. It contains essential f
 
 Main { using (var ctx = Context.CreateConsole()) first_file.Main(); }
 
-### Web Application
+### ASP.NET Web Application
 
 ASP.NET Integrated Pipeline | Pchp.Core.RequestHandler | using (var ctx = new Context()){ requested_file.Main(); }
+
+### ASP.NET Core Request Delegate
+
+TBD: UsePhp(IApplicationBuilder) | handle request to .php | invoke corresponding Main method
 
 ## Pchp.Core.Context
 
