@@ -40,6 +40,7 @@
   * [x] Global variables
   * [x] Reflection
   * [ ] Dynamic compilation
+- [ ] Peachpie NuGet packages
 
 **PHP Packages**
 
