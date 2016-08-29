@@ -75,4 +75,4 @@
 **Web Server Integration**
 
 - [x] ASP.NET Integrated Pipeline Request Handler
-- [ ] ASP.NET Core Request Delegate
+- [x] ASP.NET Core Request Delegate
