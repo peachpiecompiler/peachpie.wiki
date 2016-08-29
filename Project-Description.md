@@ -1,4 +1,4 @@
-Peachpie is a modern PHP compiler based on **Roslyn **by Microsoft and drawing from our popular **Phalanger **project. It allows PHP to be executed within the .NET framework, thereby opening the door for PHP developers into the world of .NET – and vice versa.
+Peachpie is a modern PHP compiler based on **Roslyn** by Microsoft and drawing from our popular **Phalanger **project. It allows PHP to be executed within the .NET framework, thereby opening the door for PHP developers into the world of .NET – and vice versa.
 
 The goal of the project is to **compile legacy PHP code into portable class libraries**, which enables developers to build **cross-platform** apps and libraries for Microsoft platforms quickly and easily. As a direct result, PHP applications powered by Peachpie would run across all devices and operating systems that are able to run .NET.
 
