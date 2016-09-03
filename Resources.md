@@ -4,6 +4,7 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 ## Proprietary resources
 * [Blog](http://www.peachpie.io/blog)
 * [Introductory Video](https://www.youtube.com/watch?v=GVWVInYiYLY)
+* [.NET Core compiling PHP with Peachpie, on Docker] (https://www.youtube.com/watch?v=ESLJtlQ_AxY)
 
 ## External resources
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
