@@ -7,6 +7,10 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
+## .NET Core App
+
+Using Visual Studio Code, .NET Core apps can be built and run with use of existing NuGet packages. For the full tutorial see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
+
 ## Building Peachpie Compiler
 
 Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
