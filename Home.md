@@ -17,7 +17,7 @@ Welcome to the Peachpie Wiki.
 - IDE
 - Phalanger
 - improved PHP web apps
-- portable apps
+- .NET Core apps
 - other references
 
 # Using Peachpie
