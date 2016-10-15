@@ -7,15 +7,22 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-## .NET Core App
+The compiler targets two major platforms - **Standard .NET Framework** 4.5 and **.NET Core** 1.0.
 
-Using Visual Studio Code, .NET Core apps can be built and run with use of NuGet packages. See [[project.json]] for the project configuration description.
+# .NET Core
 
-For the full tutorial see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
+The build process relies on `project.json` file which `dotnet` uses to build and run your project.
+
+1. Install .NET Core SDK for your platform.
+2. Optionally. Install an IDE like free Visual Studio Code which supports PHP language pretty well.
+3. Modify [[project.json]] within your project to tell `dotnet` how to build PHP code.
+4. Start your project by typing `dotnet run`.
+
+For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
 # Standard .NET Framework
 
-To compile PHP projects on a command line to produce standard .NET assemblies with PDB, build Peachpie compiler command line tool (`peach.exe`) and compile PHP source files as follows:
+To compile PHP projects on a command line to produce standard .NET assemblies with PDB, build Peachpie compiler command line tool [[peach.exe]] and compile PHP source files as follows:
 
 ## Building Peachpie Compiler
 
