@@ -9,7 +9,9 @@ Peachpie consists of three components:
 
 ## .NET Core App
 
-Using Visual Studio Code, .NET Core apps can be built and run with use of existing NuGet packages. For the full tutorial see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
+Using Visual Studio Code, .NET Core apps can be built and run with use of NuGet packages. See [[project.json]] for the project configuration description.
+
+For the full tutorial see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
 ## Building Peachpie Compiler
 
