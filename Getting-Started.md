@@ -13,6 +13,10 @@ Using Visual Studio Code, .NET Core apps can be built and run with use of NuGet 
 
 For the full tutorial see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
+# Standard .NET Framework
+
+To compile PHP projects on a command line to produce standard .NET assemblies with PDB, build Peachpie compiler command line tool (`peach.exe`) and compile PHP source files as follows:
+
 ## Building Peachpie Compiler
 
 Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
