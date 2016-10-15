@@ -8,7 +8,7 @@ Note: for Peachpie 0.2.0 (when released) and newer.
 
 ## Sample `project.json`
 
-``` json
+```javascript
 {
   "version": "1.0.0-*",
   "buildOptions": {
