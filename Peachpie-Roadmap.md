@@ -17,7 +17,7 @@
 - [x] Indirect variable access
 - [x] Indirect function call
 - [x] Indirect class access
-- [ ] Variable arguments (params)
+- [x] Variable arguments (params)
 - [x] Inclusions (include, require, once)
 - [ ] Traits
 - [ ] Closures, Delegates
@@ -29,6 +29,10 @@
 - [x] Class Library
 
 **Tests**
+
+- [ ] Travis Continuous Integration
+- [ ] Unit tests
+- [x] Comparison to PHP runtime tests
 
 **API**
 
@@ -61,6 +65,8 @@
 - [ ] Reflection
 
 **Code Performance**
+
+- [x] .NET performance diagnostics
 
 **.NET Both-Way Interoperability**
 
