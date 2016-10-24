@@ -10,8 +10,9 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
 * [InfoWorld article](http://www.infoworld.com/article/3043974/application-development/peachpie-compiler-aims-to-bring-php-to-net.html)
 * [Second Microsoft Channel 9 Interview] (https://channel9.msdn.com/Shows/On-NET/Benjamin-Fistein--Jakub-Mek-Peachpie-PHP-compiler-for-NET)
-* Microsoft .NET Rocks podcast: Coming soon!
+* [Microsoft .NET Rocks podcast](http://www.dotnetrocks.com/?show=1357)
 * [Symfony.fi article](https://www.symfony.fi/entry/exotic-php-implementations-hippyvm-jphp-tagua-vm-peachpie)
+* [I-programmer article](http://i-programmer.info/programming/php/10193-peachpie-open-source-php-to-net-compiler.html)
 
 ## Benchmarks
 We regularly produce benchmarks to test the performance of Peachpie against that of PHP 7 and PHP 5.6. Please refer to [www.peachpie.io/benchmarks](http://www.peachpie.io/benchmarks) for an extensive list of microbenchmarks.
