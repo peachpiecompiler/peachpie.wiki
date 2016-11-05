@@ -9,6 +9,7 @@
   * [x] Routine declaration
   * [x] Types declaration
   * [x] Statements compiler
+  * [ ] Method overloads, Ghost stubs
 - [x] Expressions (missing few operators and expressions)
 - [x] Type Hierarchy and Conversions
 - [ ] Value copying
