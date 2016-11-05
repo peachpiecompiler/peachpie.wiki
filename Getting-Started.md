@@ -1,9 +1,9 @@
 ## How Does It Work
 
 Peachpie consists of three components:
-- The compiler (**peach.exe** on .NET Framework 4.5 or **Peachpie.Compiler.Tools** NuGet package on .NET Core) that builds regular .NET assemblies with PDB symbol information from given PHP files.
-- The runtime (**Peachpie.Runtime.dll**) containing functionality that is required by compiled assembly while running.
-- The libraries (**Peachpie.Library.dll** and others) containing implementation of PHP functions, classes, constants etc.
+- The compiler (**peach.exe** on .NET Framework 4.5 or **Peachpie.Compiler.Tools** NuGet package on .NET Core) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
+- The runtime (**Peachpie.Runtime.dll**) containing the functionality that is required by the compiled assembly while running.
+- The libraries (**Peachpie.Library.dll** and others) containing the implementation of PHP functions, classes, constants etc.
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
@@ -11,10 +11,10 @@ The compiler targets two major platforms - **Standard .NET Framework** 4.5 and *
 
 # .NET Core
 
-The build process relies on `project.json` file which `dotnet` uses to build and run your project.
+The build process relies on a `project.json` file, which `dotnet` uses to build and run your project.
 
 1. Install .NET Core SDK for your platform.
-2. Optionally. Install an IDE like free Visual Studio Code which supports PHP language pretty well.
+2. Optionally. Install an IDE like the free Visual Studio Code which supports the PHP language quite well.
 3. Modify [[project.json]] within your project to tell `dotnet` how to build PHP code.
 4. Start your project by typing `dotnet run`.
 
@@ -22,7 +22,7 @@ For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/
 
 # Standard .NET Framework
 
-To compile PHP projects on a command line to produce standard .NET assemblies with PDB, build Peachpie compiler command line tool [[peach.exe]] and compile PHP source files as follows:
+To compile PHP projects on the command line to produce standard .NET assemblies with PDB, build the Peachpie compiler command line tool [[peach.exe]] and compile PHP source files as follows:
 
 ## Building Peachpie Compiler
 
@@ -62,7 +62,7 @@ hello.exe
 
 ## Running on Web Server
 
-For running peachpie compiled programs on web servers with integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to library (.dll) and deploy necessary files to web application `Bin` folder.
+For running Peachpie-compiled programs on web servers with an integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to a library (.dll) and deploy the necessary files to the web application `Bin` folder.
 
 ### 1. Create a PHP file `index.php`:
 ```php
@@ -70,7 +70,7 @@ For running peachpie compiled programs on web servers with integrated ASP.NET pi
 
 echo "Hello from Peachpie!";
 ```
-> Note, it does not have to be `index.php`. You can create as many files you want, and in a directory structure.
+> Note, it does not have to be `index.php`. You can create as many files as you want, and in a directory structure.
 
 ### 2. Compile the file(s):
 ```shell
