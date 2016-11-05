@@ -30,7 +30,7 @@
 
 **Tests**
 
-- [ ] Travis Continuous Integration
+- [x] Travis Continuous Integration
 - [ ] Unit tests
 - [x] Comparison to PHP runtime tests
 
@@ -77,7 +77,8 @@
 **Cross Platform Apps**
 
 - [x] .NETCore, Mono, .NET 4.5 compatibility
-- [ ] Sample Apps
+- [x] Sample Apps
+- [ ] Sample GitHub projects
 
 **Web Server Integration**
 
