@@ -46,6 +46,6 @@ The class constructors are separated into three methods as follows:
 In addition, compiled PHP class contains `.cctor()` (static constructor) that initializes internal runtime descriptors and call sites.
 
 The class also contains following fields used by compiler and runtime.
-* internal PhpArray <runtimeFields>; // holds additional fields that might be set during runtime.
+* internal PhpArray &lt;runtimeFields>; // holds additional fields that might be set during runtime.
 * IPhpCallable.Invoke(Context, PhpValue[]); // implementation of IPhpCallable interface in case the class has an `__invoke` function.
 * class __statics { ... } // nested container for instance of static fields that. This is used by runtime to manage different values of static fields for each Context (typically an HTTP Request).
