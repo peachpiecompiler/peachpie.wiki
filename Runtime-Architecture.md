@@ -1,4 +1,4 @@
-The runtime is represented with **pchpcor.dll** library. It contains essential functionality used by compiled programs. It means that the compiled application depends on the runtime and the runtime has to be distributed together with the compiled program.
+The runtime is represented with **Peachpie.Runtime.dll** library. It contains essential functionality used by compiled programs. It means that the compiled application depends on the runtime and the runtime has to be distributed together with the compiled program.
 
 ## Lifecycle
 
