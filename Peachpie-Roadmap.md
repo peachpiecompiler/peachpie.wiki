@@ -63,6 +63,8 @@
 - [ ] PDO
 - [ ] Misc
 - [ ] PCRE
+  * [ ] Modification of .NET Regex
+  * [ ] Compile Regex tree in PHP code compile time
 - [ ] SPL
 - [ ] Reflection
 
