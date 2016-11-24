@@ -11,6 +11,7 @@ Peachpie Compiler options.
 |/m, /main|Specifies the application entry point (.exe target only). A script file, a class with Main method, a global function or a static method.|
 |/pdb|Specifies the file name and location of the .pdb file.|
 |/out|Specifies the output file name. Default is a base name of file with main class or first file.|
+|/doc|If given, XML documentation will be generated. Optional value specifies the XML file name, without the value the name of output assembly will be used.|
 |/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`. `winmdobj`, `appcontainerexe`.|
 
 ### Usage
@@ -23,8 +24,8 @@ Peachpie Compiler options.
 
 * Compile a web application to be deployed on Web Server.
 
-`peach.exe /target:library /out:mywebapp.dll *.php`
+`peach.exe /target:library /out:website.dll *.php`
 
-* Compile a class library to be referenced and used from a C# project.
+* Compile a class library to be referenced and used from a C# project. XML documentation will be created so IntelliSense in Visual Studio gives you symbols documentation.
 
-`peach.exe /target:library /out:mylibrary.dll *.php`
+`peach.exe /target:library /doc /out:mylibrary.dll *.php`
