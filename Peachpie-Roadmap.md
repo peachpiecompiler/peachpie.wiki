@@ -77,6 +77,7 @@
 - [x] Generating portable assemblies
 - [x] Calling .NET objects from PHP
 - [ ] .NET generics
+- [x] Generate XML documentation
 
 **Cross Platform Apps**
 
