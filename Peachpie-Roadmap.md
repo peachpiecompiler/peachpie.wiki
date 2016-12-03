@@ -20,6 +20,7 @@
 - [x] Indirect class access
 - [x] Variable arguments (params)
 - [x] Inclusions (include, require, once)
+- [x] Autoload (__autoload, spl)
 - [ ] Traits
 - [ ] Closures, Delegates
   * [ ] Lambda functions
