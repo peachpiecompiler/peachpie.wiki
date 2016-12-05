@@ -14,7 +14,7 @@
 - [x] Type Hierarchy and Conversions
 - [ ] Value copying
 - [x] Value aliasing
-- [ ] Array access for strings
+- [x] Array access for strings
 - [x] Indirect variable access
 - [x] Indirect function call
 - [x] Indirect class access
