@@ -1,4 +1,4 @@
-Note: for Peachpie 0.2.0 (when released) and newer.
+Note: for Peachpie 0.2.0 and newer.
 
 .NET Core projects can be configured to target the PHP language by modifying their `project.json` file. Three settings have to be added/changed in order to use Peachpie compiler instead of the default C# and to target `Peachpie.Runtime` in addition to standard `System.Runtime`.
 
