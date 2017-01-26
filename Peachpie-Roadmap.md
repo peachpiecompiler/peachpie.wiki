@@ -12,7 +12,7 @@
   * [x] Method overrides, Ghost stubs
 - [x] Expressions (missing few operators and expressions)
 - [x] Type Hierarchy and Conversions
-- [ ] Value copying
+- [x] Value copying
 - [x] Value aliasing
 - [x] Array access for strings
 - [x] Indirect variable access
@@ -56,14 +56,15 @@
 - [x] Variables
 - [x] Strings
 - [x] Arrays
-- [ ] Streams
+- [x] Streams
 - [ ] Mail
 - [ ] Hash
-- [ ] File System
+- [x] File System
 - [ ] Serialization
 - [ ] PDO
-- [ ] Misc
-- [ ] PCRE
+- [x] Misc
+- [x] PCRE
+  * [ ] PCRE syntax parser
   * [ ] Modification of .NET Regex
   * [ ] Compile Regex tree in PHP code compile time
 - [ ] SPL
