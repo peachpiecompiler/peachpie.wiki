@@ -5,6 +5,8 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Blog](http://www.peachpie.io/blog)
 * [Introductory Video](https://www.youtube.com/watch?v=GVWVInYiYLY)
 * [.NET Core compiling PHP with Peachpie, on Docker] (https://www.youtube.com/watch?v=ESLJtlQ_AxY)
+* [Visual Studio Code extension](https://www.youtube.com/watch?v=hBiixbockK4)
+* [Avabced C#/PHP interoperability](https://www.youtube.com/watch?v=xnQTsdJhvtk)
 
 ## External resources
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
