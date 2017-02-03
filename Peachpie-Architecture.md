@@ -33,19 +33,19 @@ PHP classes are compiled as CLR classes, compatible with C# syntax and semantic.
 The class constructors are separated into three methods as follows:
 
 ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) class X {
+* ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) [PhpFieldsOnlyCtor]protected .ctor(`Context` ctx)
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) .ctor(`Context` ctx [, ... ctorparams])
-* ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) .phpnew(`Context` ctx, [, ... ctorparams])
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) __construct([ctorparams])
 
 }
 
-> - .ctor() is used by C# programs and for purposes of constructing a new instance of the object. .ctor() internally constructs the object, initializes fields and calls proper PHP constructor if any.
-> - .phpnew() is helper routine used by compiler that initializes the instance without invoking PHP constructor. This is used when PHP class inherits another PHP class; in such case base PHP constructor must not be called.
-> - __construct() is an optional PHP constructor.
+> - `[PhpFieldsOnlyCtor].ctor()` is minimal constructor that initializes the instance without invoking PHP constructor. This is used when PHP class inherits another PHP class; in such case base PHP constructor must not be called.
+> - `.ctor()` is used by C# programs and for purposes of constructing a new instance of the object. .ctor() internally constructs the object, initializes fields and calls proper PHP constructor if any.
+> - `__construct()` is an optional PHP constructor that might be called explicitly or as a part of `.ctor`.
 
 In addition, compiled PHP class contains `.cctor()` (static constructor) that initializes internal runtime descriptors and call sites.
 
 The class also contains following fields used by compiler and runtime.
 * internal PhpArray &lt;runtimeFields>; // holds additional fields that might be set during runtime.
-* IPhpCallable.Invoke(Context, PhpValue[]); // implementation of IPhpCallable interface in case the class has an `__invoke` function.
-* class __statics { ... } // nested container for instance of static fields that. This is used by runtime to manage different values of static fields for each Context (typically an HTTP Request).
+* IPhpCallable.Invoke(Context, PhpValue[]); // implementation of IPhpCallable interface in case the class has the magic `__invoke` function.
+* class __statics { ... } // nested container for actual instances of PHP static fields. This is used by runtime to manage different values of static fields for each Context (typically an HTTP Request).
