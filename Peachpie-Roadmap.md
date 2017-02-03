@@ -65,7 +65,7 @@
 - [x] Misc
 - [x] PCRE
   * [ ] PCRE syntax parser
-  * [ ] Modification of .NET Regex
+  * [x] Modification of .NET Regex
   * [ ] Compile Regex tree in PHP code compile time
 - [ ] SPL
 - [ ] Reflection
@@ -85,7 +85,8 @@
 
 - [x] .NETCore, Mono, .NET 4.5 compatibility
 - [x] Sample Apps
-- [ ] Sample GitHub projects
+- [x] Sample GitHub projects
+- [ ] Mobile app sample
 
 **Web Server Integration**
 
