@@ -12,9 +12,10 @@ The library is represented by a common .NET class library (.dll file). Once the 
 
 * `internal` and `private` symbols won't be visible to the compiled script.
 
-* `public class` or `public interface` become available to the compiled script as a compatible PHP class or interface even within the same namespace.
+* `public class` or `public interface` with `[PhpType]` attribute become available to the compiled script as a compatible PHP class or interface even within the same namespace.
 ```CSharp
 // Example:
+[PhpType]
 public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
     // declaration of a PHP method in C#
     public virtual void foo(PhpArray array = null){ ... }
