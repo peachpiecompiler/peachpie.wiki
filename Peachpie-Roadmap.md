@@ -24,7 +24,7 @@
 - [ ] Anonymous classes
 - [ ] Traits
 - [ ] Closures, Delegates
-  * [ ] Lambda functions
+  * [x] C# Lambda functions
 - [ ] Eval
 - [ ] PHP Generators
 - [x] Console Application
@@ -61,7 +61,7 @@
 - [ ] Mail
 - [ ] Hash
 - [x] File System
-- [ ] Serialization
+- [x] Serialization
 - [ ] PDO
 - [x] Misc
 - [x] PCRE
