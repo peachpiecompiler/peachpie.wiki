@@ -21,6 +21,7 @@
 - [x] Variable arguments (params)
 - [x] Inclusions (include, require, once)
 - [x] Autoload (__autoload, spl)
+- [ ] Anonymous classes
 - [ ] Traits
 - [ ] Closures, Delegates
   * [ ] Lambda functions
