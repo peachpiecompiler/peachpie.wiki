@@ -59,7 +59,7 @@
 - [x] Arrays
 - [x] Streams
 - [ ] Mail
-- [ ] Hash
+- [x] Hash
 - [x] File System
 - [x] Serialization
 - [ ] PDO
@@ -70,6 +70,7 @@
   * [ ] Compile Regex tree in PHP code compile time
 - [ ] SPL
 - [ ] Reflection
+- [x] zlib
 
 **Code Performance**
 
