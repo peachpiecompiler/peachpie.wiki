@@ -63,6 +63,11 @@
 - [x] File System
 - [x] Serialization
 - [ ] PDO
+- [x] MySql
+- [ ] MySqli
+- [ ] GD2
+- [ ] cURL
+- [ ] XML, Dom
 - [x] Misc
 - [x] PCRE
   * [ ] PCRE syntax parser
@@ -71,6 +76,7 @@
 - [ ] SPL
 - [ ] Reflection
 - [x] zlib
+- [ ] Zip
 
 **Code Performance**
 
