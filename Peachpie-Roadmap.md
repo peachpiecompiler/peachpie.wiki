@@ -5,6 +5,7 @@
 - [x] Control Flow Graph & Code analysis
 - [x] Compiler on top of Roslyn, semantics
 - [x] Referencing .NET assemblies
+- [ ] Referencing script libraries
 - [x] Code generation
   * [x] Routine declaration
   * [x] Types declaration
