@@ -12,4 +12,4 @@ The runtime (*Context*) then manages the configuration `MyConfiguration`, clones
 
 In order to provide implementation of standard PHP functions `ini_get`, `ini_set`, `ini_restore`, `ini_get_all` etc, PHP options by their PHP name should be registered separately. The registration is called once per option (e.g. in a static constructor) by calling `StandardPhpOptions.Register("option.name", IniFlags, GetSetDelegate)`.
 
-This creates the option descriptor providing additional flags and delegate handling option value setter and getter. The delegate gets instance if `IPhpConfigurationService` providing instances of registered configurations from step 1.
+This creates the option descriptor providing additional flags and delegate handling option value setter and getter. The delegate gets instance of `IPhpConfigurationService` providing instances of registered configurations from step 1.
