@@ -48,7 +48,7 @@
   * [x] Reflection
   * [ ] Dynamic compilation
 - [x] Peachpie NuGet packages
-- [ ] Error handling
+- [x] Error handling
 
 **PHP Packages**
 
