@@ -24,7 +24,7 @@
 - [x] Autoload (__autoload, spl)
 - [x] Anonymous classes
 - [ ] Traits
-- [ ] Closures, Delegates
+- [ ] Closures
   * [x] C# Lambda functions
 - [ ] Eval
 - [ ] PHP Generators
@@ -100,4 +100,4 @@
 **Web Server Integration**
 
 - [x] ASP.NET Integrated Pipeline Request Handler
-- [x] ASP.NET Core Request Delegate
+- [x] ASP.NET Core Middleware
