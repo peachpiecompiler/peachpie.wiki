@@ -24,7 +24,7 @@
 - [x] Autoload (__autoload, spl)
 - [x] Anonymous classes
 - [ ] Traits
-- [ ] Closures
+- [x] Closures
   * [x] C# Lambda functions
 - [ ] Eval
 - [ ] PHP Generators
