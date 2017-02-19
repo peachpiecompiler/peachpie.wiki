@@ -13,6 +13,7 @@ The compiler outputs portable class libraries or executables compatible with .NE
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) Main(string[] *args*) : int
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) EnumerateConstants(Action&lt;string, PhpValue, bool&gt; *callback*)
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) EnumerateReferencedFunctions(Action&lt;string, RuntimeMethodHandle&gt; *callback*)
+    * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) EnumerateReferencedTypes(Action&lt;string, RuntimeTypeHandle&gt; *callback*)
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) EnumerateScripts(Action&lt;string, RuntimeMethodHandle&gt; *callback*)
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_ns.png) *namespace* **NS1**
   * ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) *class* **Class1**
