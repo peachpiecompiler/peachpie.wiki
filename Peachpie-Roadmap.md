@@ -22,6 +22,8 @@
 - [x] Variable arguments (params)
 - [x] Inclusions (include, require, once)
 - [x] Autoload (__autoload, spl)
+- [ ] Late static binding
+- [ ] "..."
 - [x] Anonymous classes
 - [ ] Traits
 - [x] Closures
