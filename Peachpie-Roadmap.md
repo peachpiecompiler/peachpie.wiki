@@ -66,6 +66,7 @@
 - [x] Hash
 - [x] File System
 - [x] Serialization
+- [ ] Sockets
 - [ ] PDO
 - [x] MySql
 - [ ] MySqli
