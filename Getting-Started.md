@@ -17,13 +17,14 @@ The build process relies on a [[project.json]] file, which `dotnet` commandline 
 2. Optionally. Install free Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
 3. Create/modify [[project.json]] to tell `dotnet` how to build PHP code.
 4. Update project dependencies with command `dotnet restore`.
-4. Start your project with command `dotnet run`.
+5. Start your project with command `dotnet run`.
 
 For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
 # Full .NET Framework
 
 While there isn't the MSBuild support, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
+
 1. Download/Clone Peachpie sources from https://github.com/iolevel/peachpie.
 2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer
 3. Build the `peach` project in either Debug or Release mode.
