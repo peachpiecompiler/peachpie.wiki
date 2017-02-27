@@ -3,7 +3,7 @@ Peachpie Compiler options.
 |Option|Purpose|
 |---|---|
 |/?, /help|Displays the command line compiler options.|
-|/r, /reference|References metadata from the specified assembly files.|
+|/r, /reference|References metadata from the specified assembly files. By default compiler already references `mscorlib`, `Peachpie.Runtime` and `Peachpie.Library`|
 |/debug, /debug+|Whether to emit debugging information.|
 |/debug-|Does not emit debugging information.|
 |/o, /optimize, /o+, /optimize+|Whether to emit code optimized for release.|
