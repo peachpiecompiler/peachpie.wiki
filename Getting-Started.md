@@ -7,7 +7,7 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0.
+The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Mono (Android, iOS).
 
 # .NET Core
 
