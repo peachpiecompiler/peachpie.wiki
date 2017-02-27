@@ -13,7 +13,7 @@ The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NE
 
 The build process relies on a [[project.json]] file, which `dotnet` commandline utility uses to build and run the project.
 
-1. Install .NET Core 1.0 SDK for your platform.
+1. Install [.NET Core 1.0 SDK](https://www.microsoft.com/net/core) for your platform.
 2. Optionally. Install free Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
 3. Create/modify [[project.json]] to tell `dotnet` how to build PHP code.
 4. Update project dependencies with command `dotnet restore`.
