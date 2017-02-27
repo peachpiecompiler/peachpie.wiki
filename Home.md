@@ -14,4 +14,5 @@
 # Internals
 - [[Peachpie Architecture]]
 - [[Compiler Architecture]]
+- [[Runtime Architecture]]
 - [[Enums]]

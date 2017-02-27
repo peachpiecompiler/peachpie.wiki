@@ -1,17 +1,17 @@
 ## How Does It Work
 
 Peachpie consists of three components:
-- The compiler (**peach.exe** on .NET Framework 4.5 or **Peachpie.Compiler.Tools** NuGet package on .NET Core) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
+- The compiler (**peach.exe** on .NET Framework 4.6 or **Peachpie.Compiler.Tools** NuGet package on .NET Core) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
 - The runtime (**Peachpie.Runtime.dll**) containing the functionality that is required by the compiled assembly while running.
 - The libraries (**Peachpie.Library.dll** and others) containing the implementation of PHP functions, classes, constants etc.
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-The compiler targets two major platforms - **Standard .NET Framework** 4.5 and **.NET Core** 1.0.
+The compiler targets two major platforms - **Standard .NET Framework** 4.6 and **.NET Core** 1.0.
 
 # .NET Core
 
-The build process relies on a `project.json` file, which `dotnet` uses to build and run your project.
+The build process relies on a [[project.json]] file, which `dotnet` uses to build and run the project.
 
 1. Install .NET Core SDK for your platform.
 2. Optionally. Install an IDE like the free Visual Studio Code which supports the PHP language quite well.

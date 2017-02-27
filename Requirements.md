@@ -7,13 +7,14 @@ Peachpie is compatible with .NET standard 1.6 or higher, .NET Framework 4.6, .NE
 
 ## Web Server
 
-Peachpie can be utilized by various web server. Currently officially supported are:
+Peachpie can be utilized by various web servers. Currently officially supported are:
 
 1. ASP.NET Core, Kestrel
 2. IIS 7 (integrated pipeline), Azure
 
 ## Optional: Visual Studio Code
 
-- [Visual Studio](https://code.visualstudio.com/)
+- .NET Core
+- [Visual Studio Code](https://code.visualstudio.com/)
 - [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 - [Peachpie for VS Code Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)
