@@ -10,6 +10,8 @@
 - [[Libraries Architecture]]
 
 # Samples
+- [Console Application](https://github.com/iolevel/peachpie-samples/tree/master/console-application)
+- [Web Application](https://github.com/iolevel/peachpie-samples/tree/master/web-application)
 
 # Internals
 - [[Peachpie Architecture]]

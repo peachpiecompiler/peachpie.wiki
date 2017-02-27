@@ -1,34 +1,39 @@
 ## How Does It Work
 
 Peachpie consists of three components:
-- The compiler (**peach.exe** on .NET Framework 4.6 or **Peachpie.Compiler.Tools** NuGet package on .NET Core) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
+- The compiler (*peach.exe* on .NET Framework 4.6 or *Peachpie.Compiler.Tools* NuGet package when using `project.json`) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
 - The runtime (**Peachpie.Runtime.dll**) containing the functionality that is required by the compiled assembly while running.
 - The libraries (**Peachpie.Library.dll** and others) containing the implementation of PHP functions, classes, constants etc.
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-The compiler targets two major platforms - **Standard .NET Framework** 4.6 and **.NET Core** 1.0.
+The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0.
 
 # .NET Core
 
-The build process relies on a [[project.json]] file, which `dotnet` uses to build and run the project.
+The build process relies on a [[project.json]] file, which `dotnet` commandline utility uses to build and run the project.
 
-1. Install .NET Core SDK for your platform.
-2. Optionally. Install an IDE like the free Visual Studio Code which supports the PHP language quite well.
-3. Modify [[project.json]] within your project to tell `dotnet` how to build PHP code.
-4. Start your project by typing `dotnet run`.
+1. Install .NET Core 1.0 SDK for your platform.
+2. Optionally. Install free Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
+3. Create/modify [[project.json]] to tell `dotnet` how to build PHP code.
+4. Update project dependencies with command `dotnet restore`.
+4. Start your project with command `dotnet run`.
 
 For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
-# Standard .NET Framework
+# Full .NET Framework
 
-To compile PHP projects on the command line to produce standard .NET assemblies with PDB, build the Peachpie compiler command line tool [[peach.exe]] and compile PHP source files as follows:
-
-## Building Peachpie Compiler
-
-Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer, and build the `peach` project. All the necessary output can be found in `src\compiler\peach\bin\Debug\` directory.
+While there isn't the MSBuild support, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
+1. Download/Clone Peachpie sources from https://github.com/iolevel/peachpie.
+2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer
+3. Build the `peach` project in either Debug or Release mode.
+4. All the necessary output is located in `src\compiler\peach\bin\Debug\` directory.
 
 ***
+
+See [[peach.exe]] for the command line usage.
+
+## Example Hello World Applications for .NET Framework 4.6
 
 ## Building Hello World
 
@@ -36,13 +41,11 @@ Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer, 
 ```php
 <?php
 
-class MyClass {
-    static function GetHello() {
-        return "Hello World!";
-    }
+function hello() {
+    return "Hello World!";
 }
 
-echo MyClass::GetHello();
+echo hello();
 ```
 
 ### 2. Compile the file to an executable:
@@ -56,13 +59,14 @@ Run the executable.
 ```shell
 hello.exe
 ```
+
 > Note, the compiled file requires `Peachpie.Runtime.dll` and `Peachpie.Library.dll`.
 
 ***
 
-## Running on Web Server
+## Running on IIS Web Server
 
-For running Peachpie-compiled programs on web servers with an integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to a library (.dll) and deploy the necessary files to the web application `Bin` folder.
+For running Peachpie-compiled programs on web servers with an integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to a library (.dll) and deploy the necessary files to the web application's `Bin` folder.
 
 ### 1. Create a PHP file `index.php`:
 ```php
@@ -70,20 +74,21 @@ For running Peachpie-compiled programs on web servers with an integrated ASP.NET
 
 echo "Hello from Peachpie!";
 ```
-> Note, it does not have to be `index.php`. You can create as many files as you want, and in a directory structure.
+
+> Note, it does not have to be `index.php`. You can create as many files as you want, in a custom directory structure.
 
 ### 2. Compile the file(s):
 ```shell
-peach.exe /target:library /out:MyApp.dll *.php
+peach.exe /target:library /out:website.dll *.php
 ```
 
 ### 3. Deploy on web server:
 
-a) Copy `MyApp.dll`, `Peachpie.Runtime.dll`, `Peachpie.Library.dll` and `Peachpie.RequestHandler.dll` to Web Application `Bin` directory.
+a) Copy `website.dll`, `Peachpie.RequestHandler.dll` and additional runtime assemblies as depicted on screen below to the Web Application `Bin` directory.
 
 ![Deploying Files on Azure](https://github.com/iolevel/peachpie/wiki/img/webserver-files.png)
 
-b) Create `Web.Config` file in the Web Application root with the following content:
+b) Create `web.config` file in the Web Application root with the following content:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
