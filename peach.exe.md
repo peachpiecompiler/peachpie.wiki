@@ -20,12 +20,12 @@ Peachpie Compiler options.
 ### Example
 * Compile a console application to an executable file.
 
-`peach.exe /target:exe /out:myprogram.exe main.php src\*.php`
+`peach.exe /target:exe /out:myprogram.exe main.php src\**\*.php`
 
 * Compile a web application to be deployed on Web Server.
 
-`peach.exe /target:library /out:website.dll *.php`
+`peach.exe /target:library /out:website.dll **\*.php`
 
 * Compile a class library to be referenced and used from a C# project. XML documentation will be created so IntelliSense in Visual Studio gives you symbols documentation.
 
-`peach.exe /target:library /doc /out:mylibrary.dll *.php`
+`peach.exe /target:library /doc /out:mylibrary.dll **\*.php`
