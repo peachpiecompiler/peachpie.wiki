@@ -36,7 +36,7 @@ See [[peach.exe]] for the command line usage.
 
 ## Example Hello World Applications for .NET Framework 4.6
 
-## Building Hello World
+## Building Hello World Command Line App
 
 ### 1. Create a simple PHP file named `hello.php`:
 ```php
