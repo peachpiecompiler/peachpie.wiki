@@ -21,6 +21,10 @@ The build process relies on a [[project.json]] file, which `dotnet` commandline 
 
 For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
 
+## ASP.NET Core WebSite
+
+See [ASP.NET Core & Kestrel](https://github.com/iolevel/peachpie-samples/tree/master/web-application) sample project for more details.
+
 # Full .NET Framework
 
 While there isn't the MSBuild support yet, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
