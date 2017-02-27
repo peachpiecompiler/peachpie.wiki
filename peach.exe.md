@@ -11,8 +11,11 @@ Peachpie Compiler options.
 |/m, /main|Specifies the application entry point (.exe target only). A script file, a class with Main method, a global function or a static method.|
 |/pdb|Specifies the file name and location of the .pdb file.|
 |/out|Specifies the output file name. Default is a base name of file with main class or first file.|
-|/doc|If given, XML documentation will be generated. Optional value specifies the XML file name, without the value the name of output assembly will be used.|
-|/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`. `winmdobj`, `appcontainerexe`.|
+|/doc, /xmldoc|If given, XML documentation will be generated. Optional value specifies the XML file name, without the value the name of output assembly will be used.|
+|/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`. 
+`winmdobj`, `appcontainerexe`.|
+|/phpdoctypes+, /phpdoctypes-|Enables or disables strict PHPDoc type mode.|
+|/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
 
 ### Usage
 `peach.exe [options] file1 file2 wildcards ...`
