@@ -72,7 +72,8 @@
 - [ ] MySqli
 - [ ] GD2
 - [ ] cURL
-- [ ] XML, Dom
+- [x] XML
+- [ ] Dom
 - [x] Misc
 - [x] PCRE
   * [ ] PCRE syntax parser
