@@ -12,6 +12,8 @@ Peachpie can be utilized by various web servers. Currently officially supported 
 1. ASP.NET Core, Kestrel
 2. IIS 7 (integrated pipeline), Azure
 
+> Among a web server, Peachpie targets also command line executables that run standalone.
+
 ## Optional: Visual Studio Code
 
 - .NET Core

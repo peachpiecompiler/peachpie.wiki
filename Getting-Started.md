@@ -56,7 +56,7 @@ Run the executable.
 ```shell
 hello.exe
 ```
-> Note, the compiled file requires `pchpcor.dll` and `pchplib.dll`.
+> Note, the compiled file requires `Peachpie.Runtime.dll` and `Peachpie.Library.dll`.
 
 ***
 
@@ -79,7 +79,7 @@ peach.exe /target:library /out:MyApp.dll *.php
 
 ### 3. Deploy on web server:
 
-a) Copy `MyApp.dll`, `pchpcor.dll`, `pchplib.dll` and `Pchp.RequestHandler.dll` to Web Application `Bin` directory.
+a) Copy `MyApp.dll`, `Peachpie.Runtime.dll`, `Peachpie.Library.dll` and `Peachpie.RequestHandler.dll` to Web Application `Bin` directory.
 
 ![Deploying Files on Azure](https://github.com/iolevel/peachpie/wiki/img/webserver-files.png)
 
@@ -89,7 +89,7 @@ b) Create `Web.Config` file in the Web Application root with the following conte
 <configuration>
   <system.webServer>
     <handlers>
-      <add name="PhpHandler" path="*.php" verb="*" type="Pchp.Core.RequestHandler, Pchp.RequestHandler" preCondition="integratedMode" />
+      <add name="PhpHandler" path="*.php" verb="*" type="Pchp.Core.RequestHandler, Peachpie.RequestHandler" preCondition="integratedMode" />
     </handlers>
   </system.webServer>
 </configuration>
