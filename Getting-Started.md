@@ -23,7 +23,7 @@ For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/
 
 # Full .NET Framework
 
-While there isn't the MSBuild support, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
+While there isn't the MSBuild support yet, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
 
 1. Download/Clone Peachpie sources from https://github.com/iolevel/peachpie.
 2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer
