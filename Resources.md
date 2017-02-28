@@ -6,7 +6,7 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Introductory Video](https://www.youtube.com/watch?v=GVWVInYiYLY)
 * [.NET Core compiling PHP with Peachpie, on Docker] (https://www.youtube.com/watch?v=ESLJtlQ_AxY)
 * [Visual Studio Code extension](https://www.youtube.com/watch?v=hBiixbockK4)
-* [Avabced C#/PHP interoperability](https://www.youtube.com/watch?v=xnQTsdJhvtk)
+* [Advanced C#/PHP interoperability](https://www.youtube.com/watch?v=xnQTsdJhvtk)
 
 ## External resources
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
@@ -15,6 +15,8 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Microsoft .NET Rocks podcast](http://www.dotnetrocks.com/?show=1357)
 * [Symfony.fi article](https://www.symfony.fi/entry/exotic-php-implementations-hippyvm-jphp-tagua-vm-peachpie)
 * [I-programmer article](http://i-programmer.info/programming/php/10193-peachpie-open-source-php-to-net-compiler.html)
+* [The Next Web, Matthew Hughes, Feb 28, 2017](https://thenextweb.com/dd/2017/02/28/company-figured-run-wordpress-net/#.tnw_1M16kfUe)
+* [Ben Adams' WordPress benchmark](https://github.com/benaadams/PeachpieBenchmarks)
 
 ## Benchmarks
 We regularly produce benchmarks to test the performance of Peachpie against that of PHP 7 and PHP 5.6. Please refer to [www.peachpie.io/benchmarks](http://www.peachpie.io/benchmarks) for an extensive list of microbenchmarks.
