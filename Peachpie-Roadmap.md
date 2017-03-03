@@ -76,7 +76,7 @@
 - [ ] Dom
 - [x] Misc
 - [x] PCRE
-  * [ ] PCRE syntax parser
+  * [x] PCRE syntax parser
   * [x] Modification of .NET Regex
   * [ ] Compile Regex tree in PHP code compile time
 - [ ] SPL
