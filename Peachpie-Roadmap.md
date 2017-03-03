@@ -68,6 +68,7 @@
 - [x] Serialization
 - [ ] Sockets
 - [ ] PDO
+- [ ] mssql
 - [x] MySql
 - [ ] MySqli
 - [ ] GD2
