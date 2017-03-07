@@ -7,6 +7,7 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [.NET Core compiling PHP with Peachpie, on Docker] (https://www.youtube.com/watch?v=ESLJtlQ_AxY)
 * [Visual Studio Code extension](https://www.youtube.com/watch?v=hBiixbockK4)
 * [Advanced C#/PHP interoperability](https://www.youtube.com/watch?v=xnQTsdJhvtk)
+* [Blog post on 'Running WordPress on .NET Core'](http://www.peachpie.io/2017/02/wordpress-announcement.html)
 
 ## External resources
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
