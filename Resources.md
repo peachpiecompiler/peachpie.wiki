@@ -17,6 +17,8 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [I-programmer article](http://i-programmer.info/programming/php/10193-peachpie-open-source-php-to-net-compiler.html)
 * [The Next Web, Matthew Hughes, Feb 28, 2017](https://thenextweb.com/dd/2017/02/28/company-figured-run-wordpress-net/#.tnw_1M16kfUe)
 * [Ben Adams' WordPress benchmark](https://github.com/benaadams/PeachpieBenchmarks)
+* [{German} Article in Entwickler.de](https://entwickler.de/online/development/partnerschaft-mozilla-browserstack-updates-symfony-579788143.html)
+* [{Czech} Article in Svetcms.cz by Jan Polzer](http://www.svetcms.cz/wordpress-nyni-beha-net-diky-peachpie/)
 
 ## Benchmarks
 We regularly produce benchmarks to test the performance of Peachpie against that of PHP 7 and PHP 5.6. Please refer to [www.peachpie.io/benchmarks](http://www.peachpie.io/benchmarks) for an extensive list of microbenchmarks.
