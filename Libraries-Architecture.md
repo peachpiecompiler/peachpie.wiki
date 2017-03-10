@@ -57,7 +57,7 @@ public static class MyFunctions {
     // declaration of a global PHP constant 'MYCONST'
     public const int MYCONST = 456;
 
-    // declaration of a global constant that is initialized dynamically
+    // declaration of a global constant that is initialized in run time
     public static readonly int MYCONST2 = Environment.OS.Version.Major;
 }
 ```
