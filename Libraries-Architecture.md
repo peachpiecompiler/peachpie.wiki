@@ -37,7 +37,7 @@ public class ArrayIterator : IEnumerable, ArrayAccess, Countable  {
 
 ```PHP
 // Example usage in PHP:
-new ArrayIterator()->foo([]);
+(new ArrayIterator())->foo([]);
 echo ArrayIterator::$StaticField;
 echo ArrayIterator::$ContextStaticField;
 echo ArrayIterator::A_CLASS_CONSTANT;
