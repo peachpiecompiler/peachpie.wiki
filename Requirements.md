@@ -9,7 +9,7 @@ Peachpie is compatible with .NET standard 1.6 or higher, .NET Framework 4.6, .NE
 
 Peachpie can be utilized by various web servers. Currently officially supported are:
 
-1. ASP.NET Core, Kestrel
+1. ASP.NET Core, Kestrel, IIS Express
 2. IIS 7 (integrated pipeline), Azure
 
 > Among a web server, Peachpie targets also command line executables and windows executables that run standalone.
