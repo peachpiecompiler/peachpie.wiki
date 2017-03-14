@@ -96,7 +96,7 @@
 - [x] Calling .NET objects from PHP
 - [ ] .NET generics
 - [x] Generate XML documentation
-- [ ] New MSBuild SDK (Peachpie.Sdk)
+- [ ] New MSBuild SDK (Peachpie.NET.Sdk)
 
 **Cross Platform Apps**
 
