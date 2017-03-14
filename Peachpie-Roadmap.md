@@ -80,6 +80,7 @@
   * [x] PCRE syntax parser
   * [x] Modification of .NET Regex
   * [ ] Compile Regex tree in PHP code compile time
+- [ ] Soap
 - [ ] SPL
 - [ ] Reflection
 - [x] zlib
