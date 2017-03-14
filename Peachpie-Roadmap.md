@@ -22,7 +22,7 @@
 - [x] Variable arguments (params)
 - [x] Inclusions (include, require, once)
 - [x] Autoload (__autoload, spl)
-- [ ] Late static binding
+- [x] Late static binding
 - [x] varargs ("...")
 - [ ] unpacking ("...")
 - [x] Anonymous classes
