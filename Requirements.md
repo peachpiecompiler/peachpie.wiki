@@ -5,7 +5,7 @@ Peachpie is compatible with .NET standard 1.6 or higher, .NET Framework 4.6, .NE
 1. .NET Framework 4.6 (Windows)
 2. .NET Core 1.0 [(Windows, Mac OS, Linux)](https://www.microsoft.com/net/core)
 
-## Web Server
+## Optional: Web Server
 
 Peachpie can be utilized by various web servers. Currently officially supported are:
 
