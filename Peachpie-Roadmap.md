@@ -82,7 +82,7 @@
   * [ ] Compile Regex tree in PHP code compile time
 - [ ] Soap
 - [ ] SPL
-- [ ] Reflection
+- [x] Reflection
 - [x] zlib
 - [ ] Zip
 
