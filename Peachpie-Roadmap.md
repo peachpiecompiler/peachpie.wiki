@@ -65,6 +65,7 @@
 - [ ] Mail
 - [x] Hash
 - [x] File System
+- [ ] FileInfo
 - [x] Serialization
 - [ ] Sockets
 - [ ] PDO
