@@ -50,7 +50,7 @@
   * [x] Class instantiation
   * [x] Global variables
   * [x] Reflection
-  * [ ] Dynamic compilation
+  * [x] Dynamic compilation
 - [x] Peachpie NuGet packages
 - [x] Error handling
 
