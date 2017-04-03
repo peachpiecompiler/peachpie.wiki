@@ -80,7 +80,6 @@
 - [x] PCRE
   * [x] PCRE syntax parser
   * [x] Modification of .NET Regex
-  * [ ] Compile Regex tree in PHP code compile time
 - [ ] Soap
 - [ ] SPL
 - [x] Reflection
@@ -90,6 +89,7 @@
 **Code Performance**
 
 - [x] .NET performance diagnostics
+- [ ] Compile Regex tree in PHP code compile time
 
 **.NET Both-Way Interoperability**
 
@@ -97,7 +97,7 @@
 - [x] Calling .NET objects from PHP
 - [ ] .NET generics
 - [x] Generate XML documentation
-- [ ] New MSBuild SDK (Peachpie.NET.Sdk)
+- [x] New MSBuild SDK (Peachpie.NET.Sdk)
 
 **Cross Platform Apps**
 
