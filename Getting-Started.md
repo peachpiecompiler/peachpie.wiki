@@ -12,7 +12,7 @@ The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NE
 # .NET Core (msbuild)
 
 1. Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
-2. Optionally. Install Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
+2. Optionally: Install Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)) or Visual Studio 2017 ([VS2017](https://www.visualstudio.com/downloads/)).
 3. Create [[msbuild project file|msbuild]]
 4. Update project dependencies with command `dotnet restore`.
 5. Start your project with command `dotnet run`.
