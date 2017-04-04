@@ -9,13 +9,11 @@ Peachpie consists of three components:
 
 The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Mono (Android, iOS).
 
-# .NET Core (project.json)
+# .NET Core 1.0.1, 1.1 and newer (msbuild)
 
-The build process relies on a [[project.json]] file, which `dotnet` commandline utility uses to build and run the project.
-
-1. Install [.NET Core 1.0 SDK](https://www.microsoft.com/net/core) for your platform.
-2. Optionally. Install free Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
-3. Create/modify [[project.json]] to tell `dotnet` how to build PHP code.
+1. Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
+2. Optionally. Install Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
+3. Create [[msbuild project file|msbuild]]
 4. Update project dependencies with command `dotnet restore`.
 5. Start your project with command `dotnet run`.
 
