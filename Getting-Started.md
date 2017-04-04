@@ -9,7 +9,7 @@ Peachpie consists of three components:
 
 The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Mono (Android, iOS).
 
-# .NET Core 1.0.1, 1.1 and newer (msbuild)
+# .NET Core 1.1+ (msbuild)
 
 1. Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
 2. Optionally. Install Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)).
