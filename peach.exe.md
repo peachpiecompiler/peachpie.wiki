@@ -1,4 +1,4 @@
-**peach.exe** is a commandline utility invoking the compiler in order to generate DLL from set of PHP files. The utility targets .NET Framework 4.6. For .NET Core and .NET Standard projects see [[msbuild]] project.
+**peach.exe** is a command-line utility invoking the compiler in order to generate DLL from set of PHP files. The utility targets .NET Framework 4.6. For .NET Core and .NET Standard projects see [[msbuild]] project.
 
 |Option|Purpose|
 |---|---|
