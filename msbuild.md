@@ -32,8 +32,8 @@ Read the blog post about the msbuild introduction on [[http://www.peachpie.io/20
 
 The sample project file above should be saved as `project.msbuildproj`. It can be opened in Visual Studio 2017, Visual Studio Code, other IDEs or used from your favorite shell to build or run the project. Do not forget to run the `restore` task below before futher steps.
 
-1. dotnet restore project.msbuildproj`
-2. dotnet build project.msbuildproj`
+1. `dotnet restore project.msbuildproj`
+2. `dotnet build project.msbuildproj`
 
 ## Imports
 
