@@ -29,7 +29,7 @@
 - [ ] Traits
 - [x] Closures
   * [x] C# Lambda functions
-- [ ] Eval
+- [x] Eval
 - [ ] PHP Generators
 - [x] Console Application
 - [x] Web Application
