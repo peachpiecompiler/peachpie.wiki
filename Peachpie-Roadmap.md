@@ -38,7 +38,7 @@
 **Tests**
 
 - [x] Travis Continuous Integration
-- [ ] Unit tests
+- [x] Unit tests
 - [x] Comparison to PHP runtime tests
 
 **API**
