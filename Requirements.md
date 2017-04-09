@@ -1,4 +1,4 @@
-Peachpie is compatible with .NET standard 1.6 or higher, .NET Framework 4.6, .NET Core 1.0, Mono.
+Peachpie is compatible with .NET standard 1.5 or higher, .NET Framework 4.6, .NET Core 1.0, Mono.
 
 ## Prerequisites
 
@@ -13,6 +13,10 @@ Peachpie can be utilized by various web servers. Currently officially supported 
 2. IIS 7 (integrated pipeline), Azure
 
 > Among a web server, Peachpie targets also command line executables and windows executables that run standalone.
+
+## Optional: Visual Studio 2017
+
+`.msbuildproj` files can be opened directly from Visual Studio 2017 IDE. Standard functionality (`build`, `restore`, `clean`) depends on [[msbuild]] build platform. Debugging and running the application is handled fully by underlaying .NET runtime.
 
 ## Optional: Visual Studio Code
 
