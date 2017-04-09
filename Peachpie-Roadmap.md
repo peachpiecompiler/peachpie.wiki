@@ -62,7 +62,7 @@
 - [x] Strings
 - [x] Arrays
 - [x] Streams
-- [ ] Mail
+- [x] Mail
 - [x] Hash
 - [x] File System
 - [ ] FileInfo
