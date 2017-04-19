@@ -37,7 +37,8 @@
 
 **Tests**
 
-- [x] Travis Continuous Integration
+- [x] Travis CI
+- [x] MyGet CI
 - [x] Unit tests
 - [x] Comparison to PHP runtime tests
 
