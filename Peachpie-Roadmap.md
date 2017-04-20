@@ -82,6 +82,7 @@
 - [x] PCRE
   * [x] PCRE syntax parser
   * [x] Modification of .NET Regex
+- [ ] Sessions
 - [ ] Soap
 - [ ] SPL
 - [x] Reflection
