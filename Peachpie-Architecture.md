@@ -18,7 +18,7 @@ The compiler outputs portable class libraries or executables compatible with .NE
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_ns.png) *namespace* **NS1**
   * ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) *class* **Class1**
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_ns.png) *namespace* &lt;Root&gt;
-  * ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) *class* **file1.php**
+  * ![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) `[Script("file1.php")]` *class* **file1_php**
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) &lt;Main&gt;(Context *&lt;ctx&gt;*, PhpArray *&lt;locals&gt;*, object *$this*) : T
     * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) **function1**(Context *&lt;ctx&gt;*, ...) : T
 
