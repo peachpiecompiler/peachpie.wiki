@@ -33,8 +33,8 @@ PHP classes are compiled as CLR classes, compatible with C# syntax and semantic.
 
 The class constructors are separated into three methods as follows:
 
-![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) class X {
-* ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) [PhpFieldsOnlyCtor]protected .ctor(`Context` ctx)
+![](https://github.com/iolevel/peachpie/wiki/img/icon_class.png) `[PhpType("X")]` class X {
+* ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) `[PhpFieldsOnlyCtor]` protected .ctor(`Context` ctx)
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) .ctor(`Context` ctx [, ... ctorparams])
 * ![](https://github.com/iolevel/peachpie/wiki/img/icon_method.png) __construct([ctorparams])
 
