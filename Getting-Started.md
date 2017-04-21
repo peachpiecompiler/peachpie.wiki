@@ -1,7 +1,7 @@
 ## How Does It Work
 
 Peachpie consists of three components:
-- The compiler (*peach.exe* on .NET Framework 4.6 or *Peachpie.Compiler.Tools* NuGet package when using `project.json`) that builds regular .NET assemblies with PDB symbol information from the given PHP files.
+- The compiler (**peach.exe** for .NET Framework 4.6 or **Peachpie.Compiler.Tools** when using [[msbuild]]) builds regular .NET assemblies with PDB information from the given PHP files.
 - The runtime (**Peachpie.Runtime.dll**) containing the functionality that is required by the compiled assembly while running.
 - The libraries (**Peachpie.Library.dll** and others) containing the implementation of PHP functions, classes, constants etc.
 
