@@ -7,6 +7,7 @@
 |/debug, /debug+|Whether to emit debugging information.|
 |/debug-|Does not emit debugging information.|
 |/o, /optimize, /o+, /optimize+|Whether to emit code optimized for release.|
+|/langversion|The version of language to parse. Options are 5.4, 5.5, 5.6, 7.0 or 7.1. The default value is the latest supported version.|
 |/nologo|Suppresses compiler copyright message.|
 |/m, /main|Specifies the application entry point (.exe target only). A script file, a class with Main method, a global function or a static method.|
 |/pdb|Specifies the file name and location of the .pdb file.|
