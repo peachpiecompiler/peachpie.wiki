@@ -28,7 +28,7 @@ See [ASP.NET Core & Kestrel](https://github.com/iolevel/peachpie-samples/tree/ma
 While there isn't the MSBuild support yet, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
 
 1. Download/Clone Peachpie sources from https://github.com/iolevel/peachpie.
-2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2015* or newer
+2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2017* or newer
 3. Build the `peach` project in either Debug or Release mode.
 4. All the necessary output is located in `src\compiler\peach\bin\Debug\` directory.
 
