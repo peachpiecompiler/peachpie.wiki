@@ -19,7 +19,7 @@ Using [[MSBuild]] project is the recommended approach of compiling source files.
 - Optionally - Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)) or Visual Studio 2017 ([VS2017](https://www.visualstudio.com/downloads/)).
 - Create [[msbuild project file|msbuild]] within the project directory containing PHP files.
 
-## A. 1. CommandLine .NET Core Application
+## (a) CommandLine .NET Core Application
 
 1. Update [[msbuild project file|msbuild]] with following properties
 ```xml
@@ -36,7 +36,7 @@ Using [[MSBuild]] project is the recommended approach of compiling source files.
 3. Build the project
 `dotnet build` or `msbuild /t:build project.msbuildproj`
 
-## A. 2. Class Library
+## (b) Class Library
 
 1. Update [[msbuild project file|msbuild]] with following properties
 ```xml
@@ -52,15 +52,15 @@ Using [[MSBuild]] project is the recommended approach of compiling source files.
 3. Build the project
 `dotnet build` or `msbuild /t:build project.msbuildproj`
 
-## A. 3. Android/iOS App
+## (c) Android/iOS App
 
 **In progress**
 
-## A. 4. ASP.NET Core WebSite
+## (d) ASP.NET Core WebSite
 
 See [ASP.NET Core & Kestrel](https://github.com/iolevel/peachpie-samples/tree/master/web-application) sample project for more details.
 
-## A. 5. ASP.NET WebSite
+## (e) ASP.NET WebSite
 
 This type of projects requires you to compile Peachpie from sources to get `Peachpie.RequestHandler.dll`. Then follow the steps below:
 
