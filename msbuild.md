@@ -46,3 +46,11 @@ The necessary packages are downloaded by restoring the project dependencies.
 ## Supported frameworks
 
 The `TargetFramework` property can target any framework compatible Peachpie-supported frameworks - `netstandard1.5`, `net46` and higher (`netcoreapp1.0`, `netcoreapp1.1`, `netstandard1.6` etc.).
+
+## Multitargeting
+
+Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework to be built.
+
+```xml
+<TargetFrameworks>netcoreapp1.1;net46</TargetFrameworks>
+```
