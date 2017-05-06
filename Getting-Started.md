@@ -31,9 +31,11 @@ Using [[MSBuild]] project is the recommended approach of compiling source files.
 ```
 
 2. Restore project dependencies, either in the IDE or using following command:
+
 `dotnet restore`
 
-3. Build the project
+3. Build the project:
+
 `dotnet build` or `msbuild /t:build project.msbuildproj`
 
 ## (b) Class Library
@@ -47,14 +49,16 @@ Using [[MSBuild]] project is the recommended approach of compiling source files.
 ```
 
 2. Restore project dependencies, either in the IDE or using following command:
+
 `dotnet restore`
 
-3. Build the project
+3. Build the project:
+
 `dotnet build` or `msbuild /t:build project.msbuildproj`
 
 ## (c) Android/iOS App
 
-**In progress**
+*In progress*
 
 ## (d) ASP.NET Core WebSite
 
