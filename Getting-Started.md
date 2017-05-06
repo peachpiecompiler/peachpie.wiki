@@ -7,91 +7,76 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-The compiler targets two major platforms - **Full .NET Framework** 4.6 and **.NET Core** 1.0 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Mono (Android, iOS).
+The compiler targets both major platforms - **.NET Core** 1.1 and **Full .NET Framework** 4.6 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Xamarin (Android, iOS).
 
-# .NET Core (msbuild)
+# A. MSBuild
 
-1. Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
-2. Optionally: Install Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)) or Visual Studio 2017 ([VS2017](https://www.visualstudio.com/downloads/)).
-3. Create [[msbuild project file|msbuild]]
-4. Update project dependencies with command `dotnet restore`.
-5. Start your project with command `dotnet run`.
+Using [[MSBuild]] project is the recommended approach of compiling source files. See the sections below for getting started with various project types.
 
-For the full tutorial on Visual Studio Code, see http://www.peachpie.io/2016/09/visualstudio-code-php.html.
+## Before you start
 
-## ASP.NET Core WebSite
+- Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
+- Optionally - Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)) or Visual Studio 2017 ([VS2017](https://www.visualstudio.com/downloads/)).
+- Create [[msbuild project file|msbuild]] within the project directory containing PHP files.
+
+## A. 1. CommandLine .NET Core Application
+
+1. Update [[msbuild project file|msbuild]] with following properties
+```xml
+<PropertyGroup>
+    <OutputType>exe</OutputType>
+	<TargetFramework>netcoreapp1.1</TargetFramework>
+	<StartupObject>main.php</StartupObject>
+</PropertyGroup>
+```
+
+2. Restore project dependencies, either in the IDE or using following command:
+`dotnet restore`
+
+3. Build the project
+`dotnet build` or `msbuild /t:build project.msbuildproj`
+
+## A. 2. Class Library
+
+1. Update [[msbuild project file|msbuild]] with following properties
+```xml
+<PropertyGroup>
+    <OutputType>library</OutputType>
+	<TargetFrameworks>net46;netstandard1.5</TargetFrameworks>
+</PropertyGroup>
+```
+
+2. Restore project dependencies, either in the IDE or using following command:
+`dotnet restore`
+
+3. Build the project
+`dotnet build` or `msbuild /t:build project.msbuildproj`
+
+## A. 3. Android/iOS App
+
+**In progress**
+
+## A. 4. ASP.NET Core WebSite
 
 See [ASP.NET Core & Kestrel](https://github.com/iolevel/peachpie-samples/tree/master/web-application) sample project for more details.
 
-# Full .NET Framework
+## A. 5. ASP.NET WebSite
 
-While there isn't the MSBuild support yet, you have to use command line utility [[peach.exe]] that utilizes compiler. Get the program by compiling *Peachpie* from source code by yourself:
+This type of projects requires you to compile Peachpie from sources to get `Peachpie.RequestHandler.dll`. Then follow the steps below:
 
-1. Download/Clone Peachpie sources from https://github.com/iolevel/peachpie.
-2. Open the compiler project with `Peachpie.sln` in *Visual Studio 2017* or newer
-3. Build the `peach` project in either Debug or Release mode.
-4. All the necessary output is located in `src\compiler\peach\bin\Debug\` directory.
-
-***
-
-See [[peach.exe]] for the command line usage.
-
-## Example Hello World Applications for .NET Framework 4.6
-
-## Building Hello World Command Line App
-
-### 1. Create a simple PHP file named `hello.php`:
-```php
-<?php
-
-function hello() {
-    return "Hello World!";
-}
-
-echo hello();
+1. Compile the PHP project as a class library targeting `net46`
+```xml
+<PropertyGroup>
+    <OutputType>library</OutputType>
+	<TargetFrameworks>net46</TargetFrameworks>
+</PropertyGroup>
 ```
 
-### 2. Compile the file to an executable:
-```shell
-peach.exe hello.php
-```
-This will compile listed files, the first one is chosen as the entry script. The result is a `hello.exe` file.
-
-### 3. Run the hello world:
-Run the executable.
-```shell
-hello.exe
-```
-
-> Note, the compiled file requires `Peachpie.Runtime.dll` and `Peachpie.Library.dll`.
-
-***
-
-## Running on IIS Web Server
-
-For running Peachpie-compiled programs on web servers with an integrated ASP.NET pipeline like Azure, IIS 7+ or Apache with mod_mono, compile the source program to a library (.dll) and deploy the necessary files to the web application's `Bin` folder.
-
-### 1. Create a PHP file `index.php`:
-```php
-<?php
-
-echo "Hello from Peachpie!";
-```
-
-> Note, it does not have to be `index.php`. You can create as many files as you want, in a custom directory structure.
-
-### 2. Compile the file(s):
-```shell
-peach.exe /target:library /out:website.dll *.php
-```
-
-### 3. Deploy on web server:
-
-a) Copy `website.dll`, `Peachpie.RequestHandler.dll` and additional runtime assemblies as depicted on screen below to the Web Application `Bin` directory.
+2. Copy resulting `dll`, `Peachpie.RequestHandler.dll` and other depending assemblies (`Peachpie.Runtime.dll`, `Peachpie.Library.dll`) to `/bin/` directory.
 
 ![Deploying Files on Azure](https://github.com/iolevel/peachpie/wiki/img/webserver-files.png)
 
-b) Create `web.config` file in the Web Application root with the following content:
+3.  Configure `web.config` file in the Web Application root with following:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
@@ -103,9 +88,10 @@ b) Create `web.config` file in the Web Application root with the following conte
 </configuration>
 ```
 
-### 4. Run the web application in your browser
-E.g. by opening the page `http://myapp.example.org/index.php`.
+# B. In-Memory Compilation
 
-***
+See [Scripting Test](https://github.com/iolevel/peachpie/blob/master/src/Tests/Peachpie.Test/Program.cs) for a sample utilization of Peachpie API.
 
-> Note, for the full list of `peach.exe` options, see [[peach.exe]].
+# C. CommandLine Compiler
+
+See [[peach.exe]] for the standa-alone compiler tool. The tool targets full .NET Framework only.
