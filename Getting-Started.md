@@ -98,4 +98,4 @@ See [Scripting Test](https://github.com/iolevel/peachpie/blob/master/src/Tests/P
 
 # C. CommandLine Compiler
 
-See [[peach.exe]] for the standa-alone compiler tool. The tool targets full .NET Framework only.
+See [[peach.exe]] for the standalone compiler tool. The tool targets full .NET Framework only.
