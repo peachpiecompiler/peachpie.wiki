@@ -49,7 +49,7 @@ The `TargetFramework` property can target any framework compatible Peachpie-supp
 
 ## Multitargeting
 
-Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework to be built.
+Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework for the project to be built.
 
 ```xml
 <TargetFrameworks>netcoreapp1.1;net46</TargetFrameworks>
