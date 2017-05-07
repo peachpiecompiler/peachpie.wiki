@@ -15,7 +15,7 @@
 |/doc, /xmldoc|If given, XML documentation will be generated. Optional value specifies the XML file name, without the value the name of output assembly will be used.|
 |/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`,  `winmdobj`, `appcontainerexe`.|
 |/phpdoctypes+, /phpdoctypes-|Shortcut for `/phpdoctypes:All` or `/phpdoctypes:None`.|
-|/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
+|/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `\|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
 
 ### Usage
 `peach.exe [options] file1 file2 wildcards ...`
