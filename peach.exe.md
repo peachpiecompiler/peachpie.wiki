@@ -1,5 +1,8 @@
 **peach.exe** is a command-line utility invoking the compiler in order to generate DLL from set of PHP files. The utility targets .NET Framework 4.6. For .NET Core and .NET Standard projects see [[msbuild]] project.
 
+### Usage
+`peach.exe [options] file1 file2 wildcards ...`
+
 |Option|Purpose|
 |---|---|
 |/?, /help|Displays the command line compiler options.|
@@ -16,9 +19,6 @@
 |/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`,  `winmdobj`, `appcontainerexe`.|
 |/phpdoctypes+, /phpdoctypes-|Shortcut for `/phpdoctypes:All` or `/phpdoctypes:None`.|
 |/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `\|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
-
-### Usage
-`peach.exe [options] file1 file2 wildcards ...`
 
 ### Example
 * Compile a console application to an executable file.
