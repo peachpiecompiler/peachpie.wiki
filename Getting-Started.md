@@ -25,8 +25,8 @@ Using the [[MSBuild]] project is the recommended approach of compiling source fi
 ```xml
 <PropertyGroup>
     <OutputType>exe</OutputType>
-	<TargetFramework>netcoreapp1.1</TargetFramework>
-	<StartupObject>main.php</StartupObject>
+    <TargetFramework>netcoreapp1.1</TargetFramework>
+    <StartupObject>main.php</StartupObject>
 </PropertyGroup>
 ```
 
@@ -44,7 +44,7 @@ Using the [[MSBuild]] project is the recommended approach of compiling source fi
 ```xml
 <PropertyGroup>
     <OutputType>library</OutputType>
-	<TargetFrameworks>net46;netstandard1.5</TargetFrameworks>
+    <TargetFrameworks>net46;netstandard1.5</TargetFrameworks>
 </PropertyGroup>
 ```
 
@@ -72,7 +72,7 @@ This type of project requires you to compile Peachpie from the sources to get `P
 ```xml
 <PropertyGroup>
     <OutputType>library</OutputType>
-	<TargetFrameworks>net46</TargetFrameworks>
+    <TargetFrameworks>net46</TargetFrameworks>
 </PropertyGroup>
 ```
 
