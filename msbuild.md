@@ -47,6 +47,16 @@ The necessary packages are downloaded by restoring the project dependencies.
 
 The `TargetFramework` property can target any framework compatible Peachpie-supported frameworks - `netstandard1.5`, `net46` and higher (`netcoreapp1.0`, `netcoreapp1.1`, `netstandard1.6` etc.).
 
+## PHP Syntax Version
+
+The `LangVersion` property specifies the PHP syntax version. This allows to target deprecated language constructs (like `&new`) that are not allowed in latest versions of PHP already.
+
+```xml
+<LangVersion>5.4</LangVersion>
+```
+
+The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1` etc.
+
 ## Multitargeting
 
 Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework for the project to be built.
