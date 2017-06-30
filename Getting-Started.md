@@ -9,6 +9,11 @@ Peachpie consists of three components:
 
 The compiler targets both major platforms - **.NET Core** 1.1 and **Full .NET Framework** 4.6 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Xamarin (Android, iOS).
 
+For a brief overview of how to build Peachpie on the command line or how to use it in Visual Studio Code, please refer to the following videos:
+
+- [Command line building](https://www.youtube.com/watch?v=GVWVInYiYLY)
+- [Visual Studio Code](https://youtu.be/hBiixbockK4")
+
 # A. MSBuild
 
 Using the [[MSBuild]] project is the recommended approach of compiling source files. See the sections below for getting started with various project types.
