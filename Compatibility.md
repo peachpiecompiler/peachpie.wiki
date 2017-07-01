@@ -1,18 +1,3 @@
-# Framework Compatibility
-
-|Framework|Compilation|Test|Tutorial|
-|---|---|---|---|
-|WordPress 4.8|badge|[![Build status](https://api.travis-ci.org/iolevel/peachpie.svg?branch=master)](https://travis-ci.org/iolevel/peachpie)|[Link](http://www.peachpie.io/2017/02/wordpress-announcement.html)
-|PHPUnit 6.0|badge|[![peachpie MyGet Build Status](https://www.myget.org/BuildSource/Badge/peachpie?identifier=14586f8c-2600-412f-b9b0-39db8e930806)](https://www.myget.org/gallery/peachpie)
-|CakePHP 1.3|badge|badge|link
-|CakePHP 3.0|badge|badge|link
-|MediaWiki|badge|badge|link
-|Laravel|badge|badge|link
-|Symfony|badge|badge|link
-|CodeIgniter|badge|badge|link
-|Nette|badge|badge|link
-|Yii|badge|badge|link
-
 # Compiler & Runtime Compatibility
 
 |Feature|Status|Wiki|Issues|
