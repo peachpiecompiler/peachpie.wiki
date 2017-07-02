@@ -2,8 +2,8 @@
 
 |Feature|Status|Wiki|Issues|
 |---|---|---|---|
-|PHP Syntax|![Supported](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[Wiki](https://github.com/iolevel/peachpie/wiki/PHP-Syntax)|[Link](https://github.com/iolevel/peachpie/labels/PHP%20syntax)|
-|PE Compilation|![In progress](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[Wiki](https://github.com/iolevel/peachpie/wiki/PE-Compilation)|[Link](https://github.com/iolevel/peachpie/labels/PE%20compilation)|
+|PHP Syntax|![Supported](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[[PHP Syntax]]|[Link](https://github.com/iolevel/peachpie/labels/PHP%20syntax)|
+|PE Compilation|![In progress](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[[PE Compilation]]|[Link](https://github.com/iolevel/peachpie/labels/PE%20compilation)|
 |Reflection|![Supported](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[Wiki](https://github.com/iolevel/peachpie/wiki/Reflection)|[Link](https://github.com/iolevel/peachpie/labels/Reflection)|
 |Roslyn Integration|![Supported](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[Wiki](https://github.com/iolevel/peachpie/wiki/Rosynl-Integration)|[Link](https://github.com/iolevel/peachpie/labels/Roslyn%20integration)|
 |PHP ClassPHP Interface|![Supported](https://github.com/iolevel/peachpie/wiki/img/icon_green.png)|[Wiki](https://github.com/iolevel/peachpie/wiki/ClassPHP%20Interface)|[Link](https://github.com/iolevel/peachpie/labels/classPHP-interface)|
