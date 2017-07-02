@@ -1,4 +1,6 @@
-# Compiler & Runtime Compatibility
+The following page shows current status of the project features.
+
+## Compiler & Runtime
 
 |Feature|Status|Wiki|Issues|
 |---|---|---|---|
