@@ -24,13 +24,13 @@
 - [x] Autoload (__autoload, spl)
 - [x] Late static binding
 - [x] varargs ("...")
-- [ ] unpacking ("...")
+- [x] unpacking ("...")
 - [x] Anonymous classes
 - [ ] Traits
 - [x] Closures
   * [x] C# Lambda functions
 - [x] Eval
-- [ ] PHP Generators
+- [x] PHP Generators
 - [x] Console Application
 - [x] Web Application
 - [x] Class Library
