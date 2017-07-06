@@ -12,7 +12,7 @@ The compiler targets both major platforms - **.NET Core** 1.1 and **Full .NET Fr
 For a brief overview of how to build Peachpie on the command line or how to use it in Visual Studio Code, please refer to the following videos:
 
 - [Command line building](https://www.youtube.com/watch?v=GVWVInYiYLY)
-- [Visual Studio Code](https://youtu.be/hBiixbockK4")
+- [Visual Studio Code](https://youtu.be/hBiixbockK4)
 
 # A. MSBuild
 
