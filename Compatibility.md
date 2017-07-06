@@ -6,6 +6,7 @@ The following page shows current status of the project features.
 |---|:---:|---|:---:|
 |PHP Syntax|![Supported](http://i.imgur.com/MGixOna.png)|[[Syntax]]|[Link](https://github.com/iolevel/peachpie/labels/syntax)|
 |PE Compilation|![In progress](http://i.imgur.com/MGixOna.png)|[[Compiler Architecture]]|[Link](https://github.com/iolevel/peachpie/labels/compilation)|
+|Debugger|![Supported](http://i.imgur.com/MGixOna.png)|[[Debugging]]|[Link](https://github.com/iolevel/peachpie/labels/debug)|
 |Reflection|![Supported](http://i.imgur.com/MGixOna.png)|[[Reflection]]|[Link](https://github.com/iolevel/peachpie/labels/Reflection)|
 |Roslyn Integration|![Supported](http://i.imgur.com/MGixOna.png)|[[Roslyn Integration]]|[Link](https://github.com/iolevel/peachpie/labels/Roslyn%20integration)|
 |PHP Class|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Class]]|[Link](https://github.com/iolevel/peachpie/labels/class)|
