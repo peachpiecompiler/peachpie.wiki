@@ -8,7 +8,6 @@ The following page shows current status of the project features.
 |PE Compilation|![In progress](http://i.imgur.com/MGixOna.png)|[[Compiler Architecture]]|[Link](https://github.com/iolevel/peachpie/labels/compilation)|
 |Debugger|![Supported](http://i.imgur.com/MGixOna.png)|[[Debugging]]|[Link](https://github.com/iolevel/peachpie/labels/debug)|
 |Reflection|![Supported](http://i.imgur.com/MGixOna.png)|[[Reflection]]|[Link](https://github.com/iolevel/peachpie/labels/Reflection)|
-|Roslyn Integration|![Supported](http://i.imgur.com/MGixOna.png)|[[Roslyn Integration]]|[Link](https://github.com/iolevel/peachpie/labels/Roslyn%20integration)|
 |PHP Classes|![Supported](http://i.imgur.com/MGixOna.png)|[[Peachpie Architecture]]|[Link](https://github.com/iolevel/peachpie/labels/class)|
 |PHP Interface|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Interface]]|[Link](https://github.com/iolevel/peachpie/labels/interface)|
 |PHP native types|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP native types]]|[Link](https://github.com/iolevel/peachpie/labels/native%20types)|
