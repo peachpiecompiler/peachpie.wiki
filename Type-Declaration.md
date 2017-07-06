@@ -1,4 +1,4 @@
-Runtime (instance of `Context` class) maintains a set of declared classes, interfaces and traits (types in general). This simulates the PHP behavior by extending the list automatically when execution passes a type declaration and by providing list of declared classes.
+Runtime (instance of `Context` class) maintains a set of declared classes, interfaces and traits (types in general). This simulates the PHP behavior by extending the set automatically when execution passes a type declaration and by providing the set of declared classes.
 
 ## Build-in Types
 
@@ -6,7 +6,7 @@ When a new `Context` (a web request or an application instance) is created, the 
 
 ## User defined types
 
-When the program execution passes a user type declaration, the type is added to the set of declared types maintained within current `Context`.
+When the program execution passes a user type declaration, the type is added to the set of declared types maintained within current `Context`. API allows to add a user defined type into the `Context` so a C# class for example can be 'injected' dynamically into the set of declared classes and used by PHP programs without the need of re-compiling.
 
 ## Autoload
 
