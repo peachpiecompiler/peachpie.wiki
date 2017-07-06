@@ -3,6 +3,7 @@
 - [[Project Goals]]
 - [[Resources]]
 - [[Peachpie Roadmap]]
+- [[Compatibility]]
 
 # Developer Documentation
 - [[Requirements]]
