@@ -32,6 +32,6 @@ The following page shows current status of the project features.
 |Indirect function call|![Supported](http://i.imgur.com/MGixOna.png)|[[Indirect funtion call]]|[Link](https://github.com/iolevel/peachpie/labels/indirect%20function%20call)|
 |PHP arrays|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP arrays]]|[Link](https://github.com/iolevel/peachpie/labels/arrays)|
 |PHP constants|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP constants]]|[Link](https://github.com/iolevel/peachpie/labels/constants)|
-|PHP Autoload|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Autoload]]|[Link](https://github.com/iolevel/peachpie/labels/autoload)|
+|PHP Autoload|![Supported](http://i.imgur.com/MGixOna.png)|[[Type Declaration]]|[Link](https://github.com/iolevel/peachpie/labels/autoload)|
 |Late Static Binding|![Supported](http://i.imgur.com/9JMb4ps.png)|[[Late Static Binding]]|[Link](https://github.com/iolevel/peachpie/labels/late%20static%20binding)|
 |PHP Generators|![In progress](http://i.imgur.com/9JMb4ps.png)|[[PHP Generators]]|[Link](https://github.com/iolevel/peachpie/labels/generators)|
