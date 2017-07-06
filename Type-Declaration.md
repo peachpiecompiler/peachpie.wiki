@@ -19,3 +19,7 @@ The autoload mechanism complies to the autoloading in the PHP language, taking i
 The runtime maintains not only the set of declared types. Every maintained types is associated with the CLR type and `PhpTypeInfo` structure providing additional metadata and methods.
 
 This allows the [[Reflection]] extension or a consumer of the compiled program to perform an additional utilization. It is possible then to analyze running programs or dynamically find and instantiate declared PHP classes within C# programs.
+
+## Internals
+
+See [[Peachpie Architecture]] for more details on how the PHP type is represented in CLI.
