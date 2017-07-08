@@ -47,7 +47,9 @@ The necessary packages are downloaded by restoring the project dependencies.
 
 The `TargetFramework` property can target any framework compatible Peachpie-supported frameworks - `netstandard1.5`, `net46` and higher (`netcoreapp1.0`, `netcoreapp1.1`, `netstandard1.6` etc.).
 
-## PHP Syntax Version
+## Properties
+
+### `LangVersion`
 
 The `LangVersion` property specifies the PHP syntax version. This allows to target deprecated language constructs (like `&new`) that are not allowed in latest versions of PHP already.
 
@@ -56,6 +58,14 @@ The `LangVersion` property specifies the PHP syntax version. This allows to targ
 ```
 
 The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1` etc.
+
+### `ShortOpenTag`
+
+Short open tag syntax (`<?`) is disabled by default. To enable it set `ShortOpenTag` property to `true`.
+
+```xml
+<ShortOpenTag>true</ShortOpenTag>
+```
 
 ## Multitargeting
 
