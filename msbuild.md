@@ -61,6 +61,8 @@ The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1` etc.
 
 ### `ShortOpenTag`
 
+> Available since `0.7.0-CI00200`
+
 Short open tag syntax (`<?`) is disabled by default. To enable it set `ShortOpenTag` property to `true`.
 
 ```xml
