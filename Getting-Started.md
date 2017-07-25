@@ -91,7 +91,7 @@ This type of project requires you to compile Peachpie from the sources to get `P
 <configuration>
   <system.webServer>
     <handlers>
-      <add name="PhpHandler" path="*.php" verb="*" type="Pchp.Core.RequestHandler, Peachpie.RequestHandler" preCondition="integratedMode" />
+      <add name="PhpHandler" path="*.php" verb="*" type="Peachpie.RequestHandler.RequestHandler, Peachpie.RequestHandler" preCondition="integratedMode" />
     </handlers>
   </system.webServer>
 </configuration>
