@@ -69,6 +69,22 @@ Short open tag syntax (`<?`) is disabled by default. To enable it set `ShortOpen
 <ShortOpenTag>true</ShortOpenTag>
 ```
 
+### `PhpDocTypes`
+
+> Available since `0.7.0-CI00299`
+
+Allows to strongly type PHP properties, functions or function parameters using regular PHP Doc comment. This is useful for keeping backward compatibility with PHP 5 and to strongly type PHP properties.
+
+Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `|`. In case there is a PHP type hint, the PHPDoc type is ignored.
+
+```xml
+<PhpDocTypes>FieldTypes</PhpDocTypes>
+```
+
+Default is `None`.
+
+> Be careful when enabling this option. Typed values cannot hold a reference.
+
 ## Multitargeting
 
 Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework for the project to be built.
