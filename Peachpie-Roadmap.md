@@ -34,6 +34,7 @@
 - [x] Console Application
 - [x] Web Application
 - [x] Class Library
+- [ ] PHAR support
 
 **Tests**
 
@@ -70,11 +71,11 @@
 - [ ] intl
 - [x] Serialization
 - [ ] Sockets
-- [ ] PDO
+- [x] PDO
 - [x] mssql
 - [x] MySql
 - [ ] MySqli
-- [ ] GD2
+- [x] GD2
 - [ ] cURL
 - [x] XML
 - [ ] Dom
@@ -84,7 +85,7 @@
   * [x] Modification of .NET Regex
 - [x] Sessions
 - [ ] Soap
-- [ ] SPL
+- [x] SPL
 - [x] Reflection
 - [x] zlib
 - [ ] Zip
