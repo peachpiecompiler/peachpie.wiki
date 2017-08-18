@@ -78,7 +78,7 @@
 - [x] GD2
 - [ ] cURL
 - [x] XML
-- [ ] Dom
+- [x] Dom
 - [x] Misc
 - [x] PCRE
   * [x] PCRE syntax parser
