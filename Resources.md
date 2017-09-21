@@ -11,6 +11,7 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Video on Running WordPress on .NET Core](https://youtu.be/R3zHxMNzSLs)
 
 ## External resources
+* [.NET Conf 2017 session](https://channel9.msdn.com/Events/dotnetConf/2017/T213)
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
 * [InfoWorld article](http://www.infoworld.com/article/3043974/application-development/peachpie-compiler-aims-to-bring-php-to-net.html)
 * [Second Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Benjamin-Fistein--Jakub-Mek-Peachpie-PHP-compiler-for-NET)
