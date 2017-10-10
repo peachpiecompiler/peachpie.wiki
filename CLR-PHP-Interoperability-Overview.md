@@ -28,9 +28,9 @@ print_r( $delegate($arg1, $arg2) );
 
 Peachpie extends the list of callable types with any CLR `delegate` or objects implementing `IPhpCallable` interface (Peachpie.Runtime.dll).
 
-Example C# code that passes a delegate to a PHP function:
+Example C# code that passes a delegate to PHP global variable:
 ```csharp
-ctx.Call("phpfoo", new Func<string, bool>( str => str.IsNormalized() ) );
+ctx.Globals["delegate"] = PhpValue.FromClr( new Func<string, bool>( str => str.IsNormalized() ) );
 ```
 
 ## (CLR) `IList`
