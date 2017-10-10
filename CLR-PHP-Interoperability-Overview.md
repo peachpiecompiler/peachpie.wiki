@@ -16,7 +16,7 @@ foreach ($enumerable as $key => $value) { }
 - `IEnumerable<KeyValuePair<Key, Value>>`; objects implementing `IEnumerable<>` of `KeyValuePair<,>`.
 - `IEnumerable` in general works with `foreach` as well. `$key` is auto-incremented starting with `0`, `$value` is the current value of enumerator.
 
-In result, standard .NET classes like `List<>`, `Dictionary<,>` or enumerators created using C# `yield` are natively supported by PHP's `foreach` construct.
+In result, standard .NET classes like .NET arrays, `ArrayList`, `List<>`, `Dictionary<,>` or enumerators created using C# `yield` are natively supported by PHP's `foreach` construct.
 
 ## (CLR) `delegate`
 
