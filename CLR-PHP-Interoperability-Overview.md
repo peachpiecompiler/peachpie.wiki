@@ -1,8 +1,8 @@
-This article provides overview of features allowing to pass objects between .NET (assuming C#) and PHP code, and expected behavior of such scenarios.
+This article provides an overview of the features that allow passing objects between .NET (assuming C#) and PHP code, and the expected behavior of such scenarios.
 
 ## (CLR) `IEnumerable`
 
-The sample PHP code below is able to consume variety of CLR objects in addition to PHP's `array` and `Traversable`.
+The sample PHP code below is able to consume a variety of CLR objects in addition to PHP's `array` and `Traversable`.
 
 ```php
 foreach ($enumerable as $key => $value) { }
@@ -10,13 +10,13 @@ foreach ($enumerable as $key => $value) { }
 
 `$enumerable` may implement following CLR interfaces:
 
-- `IPhpEnumerable` (Peachpie.Runtime.dll) is extended version of `IEnumerable`. Objects implementing this interface are capable of being enumerated in PHP `foreach`.
+- `IPhpEnumerable` (Peachpie.Runtime.dll) is the extended version of `IEnumerable`. Objects implementing this interface are capable of being enumerated in PHP `foreach`.
 - `IDictionary`; objects implementing this interface.
 - `IEnumerable<(Key, Value)>`; objects implementing `IEnumerable<>` of `ValueTuple` with two items.
 - `IEnumerable<KeyValuePair<Key, Value>>`; objects implementing `IEnumerable<>` of `KeyValuePair<,>`.
-- `IEnumerable` in general works with `foreach` as well. `$key` is auto-incremented starting with `0`, `$value` is the current value of enumerator.
+- `IEnumerable` in general works with `foreach` as well. `$key` is auto-incremented starting with `0`, `$value` is the current value of the enumerator.
 
-In result, standard .NET classes like .NET arrays, `ArrayList`, `List<>`, `Dictionary<,>` or enumerators created using C# `yield` are natively supported by PHP's `foreach` construct.
+As a result, standard .NET classes such as .NET arrays, `ArrayList`, `List<>`, `Dictionary<,>` or enumerators created using C# `yield` are natively supported by PHP's `foreach` construct.
 
 ## (CLR) `delegate`
 
@@ -28,18 +28,18 @@ print_r( $delegate($arg1, $arg2) );
 
 Peachpie extends the list of callable types with any CLR `delegate` or objects implementing `IPhpCallable` interface (Peachpie.Runtime.dll).
 
-Example C# code that passes a delegate to PHP global variable:
+Sample C# code that passes a delegate to a PHP global variable:
 ```csharp
 Context.Globals["delegate"] = PhpValue.FromClr( new Func<string, bool>( str => str.IsNormalized() ) );
 ```
 
 ## (CLR) `IList`
 
-PHP allows to access `array` and objects implementing `ArrayAccess` with square brackets as shown in the example below.
+PHP allows you to access an `array` and objects implementing `ArrayAccess` with square brackets as shown in the example below.
 
 ```php
 echo $list[10];
 ```
 
-Peachpie provides the feature for `IList` as well allowing to consume .NET arrays, `List`s and other classes in PHP.
-In future the support for objects implementing `this[index]` accessors will be added.
+Peachpie provides the feature for `IList` and allows you to consume .NET arrays, `List`s and other classes in PHP.
+In the future, the support for objects implementing `this[index]` accessors will be added.
