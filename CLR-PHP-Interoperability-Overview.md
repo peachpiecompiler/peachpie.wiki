@@ -30,7 +30,7 @@ Peachpie extends the list of callable types with any CLR `delegate` or objects i
 
 Example C# code that passes a delegate to PHP global variable:
 ```csharp
-ctx.Globals["delegate"] = PhpValue.FromClr( new Func<string, bool>( str => str.IsNormalized() ) );
+Context.Globals["delegate"] = PhpValue.FromClr( new Func<string, bool>( str => str.IsNormalized() ) );
 ```
 
 ## (CLR) `IList`
