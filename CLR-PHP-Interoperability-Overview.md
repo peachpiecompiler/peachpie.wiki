@@ -42,4 +42,4 @@ echo $list[10];
 ```
 
 Peachpie provides the feature for `IList` as well allowing to consume .NET arrays, `List`s and other classes in PHP.
-The future work also extends the support for objects implementing `this[index]` accessor.
+In future the support for objects implementing `this[index]` accessors will be added.
