@@ -1,5 +1,25 @@
 This article provides an overview of the features that allow passing objects between .NET (assuming C#) and PHP code, and the expected behavior of such scenarios.
 
+## Type System
+
+Following table shows compatible C# types and corresponding PHP type. Types from the left column should are consumed by PHP runtime transparently.
+
+CLR | PHP | PHP Features
+--- | --- | ---
+PhpValue\* | mixed | 
+bool | boolean | 
+int, uint, long | integer | 
+double, float | double | 
+string, PhpString\* | string | 
+object | object | `->`
+PhpResource\* | resource |
+PhpNumber\* | integer\|double | 
+PhpArray\*, ArrayAccess\*, IList | array, ArrayAccess | `[]`
+Iterator\*, IteratorAggregate\*, IEnumerable | iterable | `foreach`, `is_iterable`
+System.Delegate, IPhpCallable\*, string, PhpArray(2)\* | callable | `call_user_func`, `$var()`, `is_callable`
+
+> `*` CLR types declared in Peachpie.Runtime.dll library.
+
 ## (CLR) `IEnumerable`
 
 The sample PHP code below is able to consume a variety of CLR objects in addition to PHP's `array` and `Traversable`.
