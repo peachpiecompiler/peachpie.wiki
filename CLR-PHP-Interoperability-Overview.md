@@ -12,6 +12,7 @@ int, uint, long | integer |
 double, float | double | 
 string, PhpString\* | string | 
 object | object | `->`
+null | NULL | 
 PhpResource\* | resource | `is_resource`
 PhpNumber\* | integer\|double | 
 PhpArray\*, ArrayAccess\*, IList | array, ArrayAccess | `[]`
