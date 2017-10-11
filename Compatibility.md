@@ -10,7 +10,7 @@ The following page shows current status of the project features.
 |Reflection|![Supported](http://i.imgur.com/MGixOna.png)|[[Reflection]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/Reflection)|
 |PHP Classes|![Supported](http://i.imgur.com/MGixOna.png)|[[Peachpie Architecture]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/class)|
 |PHP Interface|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Interface]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/interface)|
-|PHP native types|![Supported](http://i.imgur.com/MGixOna.png)|[[CLR/PHP Interoperability Overview]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/native%20types)|
+|PHP native types|![Supported](http://i.imgur.com/MGixOna.png)|[[CLR/PHP Interoperability]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/native%20types)|
 |PHP argument unpacking|![Supported](http://i.imgur.com/9JMb4ps.png)|[[PHP argument unpacking]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/argument%20unpacking)|
 |PHP magic methods|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Magic Methods]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/magic%20methods)|
 |PHP functions|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP functions]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/functions)|
