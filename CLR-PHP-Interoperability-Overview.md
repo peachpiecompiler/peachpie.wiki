@@ -16,7 +16,7 @@ PhpResource\* | resource |
 PhpNumber\* | integer\|double | 
 PhpArray\*, ArrayAccess\*, IList | array, ArrayAccess | `[]`
 Iterator\*, IteratorAggregate\*, IEnumerable | iterable | `foreach`, `is_iterable`
-System.Delegate, IPhpCallable\*, string, PhpArray(2)\* | callable | `call_user_func`, `$var()`, `is_callable`
+delegate, IPhpCallable\*, string, PhpArray(2)\* | callable | `call_user_func`, `$var()`, `is_callable`
 
 > `*` CLR types declared in Peachpie.Runtime.dll library.
 
