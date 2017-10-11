@@ -12,7 +12,7 @@ int, uint, long | integer |
 double, float | double | 
 string, PhpString\* | string | 
 object | object | `->`
-PhpResource\* | resource |
+PhpResource\* | resource | `is_resource`
 PhpNumber\* | integer\|double | 
 PhpArray\*, ArrayAccess\*, IList | array, ArrayAccess | `[]`
 Iterator\*, IteratorAggregate\*, IEnumerable | iterable | `foreach`, `is_iterable`
