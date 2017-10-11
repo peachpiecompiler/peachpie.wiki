@@ -104,7 +104,7 @@
 - [ ] .NET generics
 - [x] Generate XML documentation
 - [x] MSBuild SDK (Peachpie.NET.Sdk)
-- [x] [[CLR/PHP Interoperability Overview]]
+- [x] [[CLR/PHP Interoperability]]
 
 **Cross Platform Apps**
 
