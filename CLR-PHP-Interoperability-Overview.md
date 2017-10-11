@@ -41,5 +41,4 @@ PHP allows you to access an `array` and objects implementing `ArrayAccess` with 
 echo $list[10];
 ```
 
-Peachpie provides the feature for `IList` and allows you to consume .NET arrays, `List`s and other classes in PHP.
-In the future, the support for objects implementing `this[index]` accessors will be added.
+Peachpie provides the feature for `System.Collections.IList` which allows consuming of .NET arrays, `List`s and other classes in PHP.
