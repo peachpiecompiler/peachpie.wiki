@@ -1,4 +1,4 @@
-Peachpie is compatible with .NET standard 1.5 or higher, .NET Framework 4.6, .NET Core 1.0, Mono.
+Peachpie is compatible with .NET standard 1.5 or higher, .NET Framework 4.6, .NET Core 1.1, Mono.
 
 ## Prerequisites
 
