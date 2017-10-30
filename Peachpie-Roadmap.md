@@ -94,7 +94,7 @@
 
 - [x] .NET performance diagnostics
 - [ ] Compile Regex tree in PHP code compile time
-- [ ] Array literals one time construction
+- [x] Array literals one time construction
 - [x] Compile-time expression evaluation
 
 **.NET Both-Way Interoperability**
