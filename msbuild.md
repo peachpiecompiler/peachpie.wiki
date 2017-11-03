@@ -21,12 +21,6 @@ Read the blog post about the msbuild introduction on [[http://www.peachpie.io/20
     <DotNetCliToolReference Include="Peachpie.Compiler.Tools" Version="0.8.0-*" />
     <PackageReference Include="Peachpie.NET.Sdk" Version="0.8.0-*" PrivateAssets="Build" />
   </ItemGroup>
-
-  <!-- A temporary solution, import C# Visual Studio design time targets in order to be able to load the project in Visual Studio -->   
-  <PropertyGroup>
-    <CSharpDesignTimeTargetsPath Condition="'$(CSharpDesignTimeTargetsPath)'==''">$(MSBuildExtensionsPath)\Microsoft\VisualStudio\Managed\Microsoft.CSharp.DesignTime.targets</CSharpDesignTimeTargetsPath>
-  </PropertyGroup>
-  <Import Project="$(CSharpDesignTimeTargetsPath)" Condition="Exists('$(CSharpDesignTimeTargetsPath)')" />
 </Project>
 ```
 
