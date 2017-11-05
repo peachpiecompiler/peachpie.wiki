@@ -7,7 +7,7 @@ Peachpie consists of three components:
 
 ![Peachpie Compiler](https://github.com/iolevel/peachpie/wiki/img/peach-process.png)
 
-The compiler targets both major platforms - **.NET Core** 1.1 and **Full .NET Framework** 4.6 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Xamarin (Android, iOS).
+The compiler targets both major platforms - **.NET Core** 1.1+ and **Full .NET Framework** 4.6 - which makes Peachpie compiled programs available on Windows, Windows Core, Windows Phone, Linux, MacOS and platforms supported by Xamarin (Android, iOS).
 
 For a brief overview of how to build Peachpie on the command line or how to use it in Visual Studio Code, please refer to the following videos:
 
@@ -20,7 +20,7 @@ Using the [[MSBuild]] project is the recommended approach of compiling source fi
 
 ## Before you start
 
-- Install [.NET Core 1.1 SDK](https://www.microsoft.com/net/core) for your platform.
+- Install [.NET Core 2.0 SDK](https://www.microsoft.com/net/core) for your platform.
 - Optionally - Visual Studio Code ([VSCode](https://code.visualstudio.com/) + [C# Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp) + [Peachpie Extension](https://marketplace.visualstudio.com/items?itemName=iolevel.peachpie-vscode)) or Visual Studio 2017 ([VS2017](https://www.visualstudio.com/downloads/)).
 - Create an [[msbuild project file|msbuild]] within the project directory containing PHP files.
 
@@ -30,7 +30,7 @@ Using the [[MSBuild]] project is the recommended approach of compiling source fi
 ```xml
 <PropertyGroup>
     <OutputType>exe</OutputType>
-    <TargetFramework>netcoreapp1.1</TargetFramework>
+    <TargetFramework>netcoreapp2.0</TargetFramework>
     <StartupObject>main.php</StartupObject>
 </PropertyGroup>
 ```
