@@ -68,6 +68,7 @@
 - [x] Hash
 - [x] File System
 - [ ] FileInfo
+- [ ] ftp
 - [ ] intl
 - [x] Serialization
 - [ ] Sockets
