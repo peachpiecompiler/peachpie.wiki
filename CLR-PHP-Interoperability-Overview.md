@@ -10,7 +10,7 @@ PhpValue\* | mixed |
 bool | boolean | 
 int, uint, long | integer | 
 double, float | double | 
-string, PhpString\* | string | 
+string, PhpString\*, byte[] | string | 
 object | object | `->`
 null | NULL | 
 PhpResource\* | resource | `is_resource`
