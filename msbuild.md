@@ -51,7 +51,7 @@ The `LangVersion` property specifies the PHP syntax version. This allows to targ
 <LangVersion>5.4</LangVersion>
 ```
 
-The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1` etc.
+The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1`, `7.2` etc.
 
 ### `ShortOpenTag`
 
