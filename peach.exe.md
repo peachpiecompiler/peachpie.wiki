@@ -10,7 +10,7 @@
 |/debug, /debug+|Whether to emit debugging information.|
 |/debug-|Does not emit debugging information.|
 |/o, /optimize, /o+, /optimize+|Whether to emit code optimized for release.|
-|/langversion|The version of language to parse. Options are 5.4, 5.5, 5.6, 7.0 or 7.1. The default value is the latest supported version.|
+|/langversion|The version of language to parse. Options are 5.4, 5.5, 5.6, 7.0, 7.1 or 7.2. The default value is the latest supported version.|
 |/shortopentag|Whether to enable PHP short open tag syntax (`<?`). Disabled by default.|
 |/shortopentag+|Shortcut for `/shortopentag:true`.|
 |/nologo|Suppresses compiler copyright message.|
