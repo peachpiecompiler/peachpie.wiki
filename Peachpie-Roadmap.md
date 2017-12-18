@@ -1,8 +1,7 @@
 **PHP 7 compatible Compiler & Runtime**
 
-- [x] PHP 5.4 Parser
-- [x] PHP 7.1 Parser
-- [x] PHP 7.2 Parser
+- [x] PHP 5.4, 5.5, 5.6 Syntax
+- [x] PHP 7.0, 7.1, 7.2 Syntax
 - [x] Control Flow Graph & Code analysis
 - [x] Compiler on top of Roslyn, semantics
 - [x] Referencing .NET assemblies
