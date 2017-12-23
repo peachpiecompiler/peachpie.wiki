@@ -26,7 +26,7 @@
 - [x] varargs ("...")
 - [x] unpacking ("...")
 - [x] Anonymous classes
-- [ ] Traits
+- [x] Traits
 - [x] Closures
   * [x] C# Lambda functions
 - [x] Eval
