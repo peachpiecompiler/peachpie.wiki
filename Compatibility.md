@@ -26,7 +26,7 @@ The following page shows current status of the project features.
 |PHPDoc|![Supported](http://i.imgur.com/MGixOna.png)|[[PHPDoc]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/PHPdoc)|
 |Anonymous Classes|![Supported](http://i.imgur.com/MGixOna.png)|[[Anonymous Classes]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/anonymous%20classes)|
 |Closures|![Supported](http://i.imgur.com/MGixOna.png)|[[Closures]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/closures)|
-|PHP Traits|![Supported](http://i.imgur.com/bnqQnBF.png)|[[PHP Traits]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/traits)|
+|PHP Traits|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Traits]]|[Link](https://github.com/peachpiecompiler/peachpie/issues/102)|
 |PHP language control structures|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP language control structures]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/language%20control%20structures)|
 |Indirect function call|![Supported](http://i.imgur.com/MGixOna.png)|[[Indirect funtion call]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/indirect%20function%20call)|
 |PHP arrays|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP arrays]]|[Link](https://github.com/peachpiecompiler/peachpie/labels/arrays)|
