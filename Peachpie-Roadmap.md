@@ -11,6 +11,7 @@
   * [x] Types declaration
   * [x] Statements compiler
   * [x] Method overrides, Ghost stubs
+  * [ ] Destructors
 - [x] Expressions (missing few operators and expressions)
 - [x] Type Hierarchy and Conversions
 - [x] Value copying
