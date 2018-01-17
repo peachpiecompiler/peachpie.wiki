@@ -68,7 +68,7 @@
 - [x] Mail
 - [x] Hash
 - [x] File System
-- [ ] FileInfo
+- [x] FileInfo
 - [ ] ftp
 - [ ] intl
 - [x] Serialization
