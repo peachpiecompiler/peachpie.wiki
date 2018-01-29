@@ -21,6 +21,7 @@
 |/t, /target|Specifies the format of the output file. Options are `exe`(default), `library`, `winexe`, `module`,  `winmdobj`, `appcontainerexe`.|
 |/phpdoctypes+, /phpdoctypes-|Shortcut for `/phpdoctypes:All` or `/phpdoctypes:None`.|
 |/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `\|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
+|/define:NAME=VALUE|Defines compile-time constant. Use of constant `NAME` in source code will be treated as `VALUE`.|
 
 ### Example
 * Compile a console application to an executable file.
