@@ -63,6 +63,17 @@ Short open tag syntax (`<?`) is disabled by default. To enable it set `ShortOpen
 <ShortOpenTag>true</ShortOpenTag>
 ```
 
+### `NoWarn`
+
+> Available since `0.9.0-CI00743`
+
+Disable specific warning messages. The warnings are identified by their ID (e.g. `PHP3006`) and can be separated by comma, semicolon or space.
+
+```xml
+<NoWarn>PHP3006;PHPX0125</NoWarn>
+```
+The sample above disables reporting of call of an undefined function and declaring a mandatory parameter behind optional parameter.
+
 ### `PhpDocTypes`
 
 > Available since `0.7.0-CI00299`
