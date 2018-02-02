@@ -95,5 +95,5 @@ Default is `None`.
 Specifying `TargetFrameworks` property is supported. The construct allows to set more than one target framework for the project to be built.
 
 ```xml
-<TargetFrameworks>netcoreapp1.1;net46</TargetFrameworks>
+<TargetFrameworks>netcoreapp2.0;net46</TargetFrameworks>
 ```
