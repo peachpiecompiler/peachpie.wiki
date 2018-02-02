@@ -22,6 +22,7 @@
 |/phpdoctypes+, /phpdoctypes-|Shortcut for `/phpdoctypes:All` or `/phpdoctypes:None`.|
 |/phpdoctypes|Specifies what PHPDoc is used for strict type information. Possible values are `None`, `FieldTypes`, `ParameterTypes`, `ReturnTypes` or `All` or their combination using vertical bar `\|`. In case there is a PHP type hint, the PHPDoc type is ignored.|
 |/d, /define|Defines compile-time constant. Usage `/d:C=VALUE` specifies that constant `C` in source code will be treated as `VALUE`.|
+|/nowarn|Disable specific warning messages|
 
 ### Example
 * Compile a console application to an executable file.
