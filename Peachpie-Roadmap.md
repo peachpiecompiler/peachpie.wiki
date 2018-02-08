@@ -76,7 +76,7 @@
 - [x] PDO
 - [x] mssql
 - [x] MySql
-- [ ] MySqli
+- [x] MySqli (most of the functionality)
 - [x] GD2
 - [ ] cURL
 - [x] XML
