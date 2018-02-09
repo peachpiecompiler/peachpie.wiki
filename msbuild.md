@@ -45,13 +45,18 @@ The `TargetFramework` property can target any framework compatible Peachpie-supp
 
 ### `LangVersion`
 
-The `LangVersion` property specifies the PHP syntax version. This allows to target deprecated language constructs (like `&new`) that are not allowed in latest versions of PHP already.
+The `LangVersion` property specifies the version of PHP semantic. This allows to treat built-in types with respect to PHP version or to allow language constructs (like `&new`) that has been removed from latest versions of PHP already.
 
 ```xml
 <LangVersion>5.4</LangVersion>
 ```
 
 The options are `5.4`, `5.5`, `5.6`, `7.0`, `7.1`, `7.2` etc.
+
+Mainly this option has effect to built-in types used in type hints, following code has a different semantic using different values of `LangVersion`:
+```php
+function foo(int $i, object $o, callable $c){} // $i is either long or class 'int', etc.
+```
 
 ### `ShortOpenTag`
 
