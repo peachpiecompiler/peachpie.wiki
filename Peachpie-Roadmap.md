@@ -1,4 +1,11 @@
-**PHP 7 compatible Compiler & Runtime**
+- [x] **0.8.0**: related work, open GitHub issues
+- [x] **0.9.0**: all the PHP 5.4 - PHP 7.2 language features support, one serious big CMS working out of the box (WordPress), most of the commonly used PHP extensions implemented, compilation technical demo ([try.peachpie.io](https://try.peachpie.io)), techempower PR
+- [ ] **0.9.3**: more PHP frameworks working, PHAR support, more PHP extensions and core functions
+- [ ] **0.9.6**: compile-time optimizations, initial runtime optimizations, `dynamic` support in C#, more C# interoperability features, Composer support
+- [ ] **0.9.9**: on-the-fly compilation
+- [ ] **1.0.0-alpha**: TBD
+
+## Feature Status
 
 - [x] PHP 5.4, 5.5, 5.6 Syntax
 - [x] PHP 7.0, 7.1, 7.2 Syntax
@@ -37,14 +44,14 @@
 - [x] Class Library
 - [ ] PHAR support
 
-**Tests**
+### Test Environments
 
 - [x] Travis CI
 - [x] MyGet CI
 - [x] Unit tests
 - [x] Comparison to PHP runtime tests
 
-**API**
+### Public API Status
 
 - [x] Variables
 - [x] Context
@@ -57,7 +64,7 @@
 - [x] Peachpie NuGet packages
 - [x] Error handling
 
-**PHP Packages**
+## Implemented PHP Extensions
 
 - [x] Math
 - [x] Output Buffering
@@ -93,14 +100,20 @@
 - [x] zlib
 - [ ] Zip
 
-**Code Performance**
+## Optimization Tasks
 
 - [x] .NET performance diagnostics
+- [x] Unreachable code elimination
+- [x] Unnecessary branching elimination
 - [ ] Compile Regex tree in PHP code compile time
 - [x] Array literals one time construction
-- [x] Compile-time expression evaluation
+- [ ] Compile-time expression evaluation
+- [ ] Lowering/simplifying expressions
+- [ ] Avoiding unnecessary value copying
+- [ ] Typed array optimizations
+- [ ] Compile on multi-core CPU in parallel
 
-**.NET Both-Way Interoperability**
+## NET Both-Way Interoperability
 
 - [x] Generating portable assemblies
 - [x] Calling .NET objects from PHP
@@ -108,15 +121,16 @@
 - [x] Generate XML documentation
 - [x] MSBuild SDK (Peachpie.NET.Sdk)
 - [x] [[CLR/PHP Interoperability Overview]]
+- [ ] DynamicMetaObjectProvider
 
-**Cross Platform Apps**
+### Cross Platform Demos
 
 - [x] .NETCore, Mono, .NET 4.5 compatibility
 - [x] Sample Apps
 - [x] Sample GitHub projects
 - [ ] Mobile app sample
 
-**Web Server Integration**
+### Web Server Integration
 
 - [x] ASP.NET Integrated Pipeline Request Handler
 - [x] ASP.NET Core Middleware
