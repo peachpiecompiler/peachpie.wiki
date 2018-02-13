@@ -20,7 +20,7 @@ The following page shows current status of the project features.
 |PHP include|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP include]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=include)|
 |PHP conversions|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP conversions]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=conversions)|
 |PHP aliasing (references)|![Supported](http://i.imgur.com/9JMb4ps.png)|[[PHP aliasing]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=aliasing%20references)|
-|PHP errors|![Miss-behaves](http://i.imgur.com/bnqQnBF.png)|[[Error Handling]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=errorhandling)|
+|PHP errors|![Miss-behaves](http://i.imgur.com/9JMb4ps.png)|[[Error Handling]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=errorhandling)|
 |eval()|![Supported](http://i.imgur.com/MGixOna.png)|[[eval()]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=eval)|
 |Variables|![Supported](http://i.imgur.com/MGixOna.png)|[[Variables]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=variables)|
 |PHPDoc|![Supported](http://i.imgur.com/MGixOna.png)|[[PHPDoc]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=PHPdoc)|
