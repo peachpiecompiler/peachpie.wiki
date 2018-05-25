@@ -59,6 +59,9 @@ public static class MyFunctions {
 
     // declaration of a global constant that is initialized in run time
     public static readonly int MYCONST2 = Environment.OS.Version.Major;
+
+    // declaration of a global constant as a C# property, evaluated every time the constant gets used
+    public static object MYCONST3 => new stdClass();
 }
 ```
 
