@@ -115,7 +115,7 @@
 - [ ] Compile on multi-core CPU in parallel
 - [ ] do not declare unreachable declarations
 
-## NET Both-Way Interoperability
+## .NET Both-Way Interoperability
 
 - [x] Generating portable assemblies
 - [x] Calling .NET objects from PHP
@@ -124,6 +124,7 @@
 - [x] MSBuild SDK (Peachpie.NET.Sdk)
 - [x] [[CLR/PHP Interoperability Overview]]
 - [ ] DynamicMetaObjectProvider
+- [x] Signing assemblies
 
 ### Cross Platform Demos
 
