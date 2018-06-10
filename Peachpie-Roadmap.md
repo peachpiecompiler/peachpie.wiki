@@ -86,7 +86,7 @@
 - [x] MySql
 - [x] MySqli (most of the functionality)
 - [x] GD2
-- [ ] cURL
+- [x] cURL
 - [x] XML
 - [x] Dom
 - [x] Misc
@@ -108,7 +108,7 @@
 - [x] Unnecessary branching elimination
 - [ ] Compile Regex tree in PHP code compile time
 - [x] Array literals one time construction
-- [ ] Compile-time expression evaluation
+- [x] Compile-time expression evaluation
 - [ ] Lowering/simplifying expressions
 - [ ] Avoiding unnecessary value copying
 - [ ] Typed array optimizations
