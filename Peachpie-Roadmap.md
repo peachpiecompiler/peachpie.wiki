@@ -125,6 +125,7 @@
 - [x] [[CLR/PHP Interoperability Overview]]
 - [ ] DynamicMetaObjectProvider
 - [x] Signing assemblies
+- [ ] [Custom Attributes](https://github.com/peachpiecompiler/peachpie/issues/106)
 
 ### Cross Platform Demos
 
