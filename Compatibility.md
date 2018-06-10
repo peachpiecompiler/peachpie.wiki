@@ -11,7 +11,7 @@ The following page shows current status of the project features.
 |PHP Classes|![Supported](http://i.imgur.com/MGixOna.png)|[[Peachpie Architecture]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=class)|
 |PHP Interface|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Interface]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=interface)|
 |PHP native types|![Supported](http://i.imgur.com/MGixOna.png)|[[CLR/PHP Interoperability Overview]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=native%20types)|
-|PHP argument unpacking|![Supported](http://i.imgur.com/9JMb4ps.png)|[[PHP argument unpacking]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=argument%20unpacking)|
+|PHP argument unpacking|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP argument unpacking]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=argument%20unpacking)|
 |PHP magic methods|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP Magic Methods]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=magic%20methods)|
 |PHP functions|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP functions]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=functions)|
 |PHP operators|![Supported](http://i.imgur.com/MGixOna.png)|[[PHP operators]]|[Link](https://github.com/peachpiecompiler/peachpie/issues?q=operators)|
