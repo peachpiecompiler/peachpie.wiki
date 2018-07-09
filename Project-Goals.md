@@ -6,5 +6,3 @@ Secondly, we strive to improve the **collaboration between PHP and .NET develope
 
 ### Harnessing the value of PHP 
 We firmly believe that there is an immense **value in the world of PHP**. It is our conviction that, if given the chance, PHP developers would come up with creative and efficient solutions. Peachpie opens up previously untouched markets for PHP programmers to explore, such as **games**, **cross-platform apps** or **IoT**. We are excited to see what products will spring forth when they will be able to use Peachpie for this purpose.
-
-You can find out more about Peachpie compiler at [www.peachpie.io/about](http://www.peachpie.io/about), where you can also find some information about the people behind the project.
