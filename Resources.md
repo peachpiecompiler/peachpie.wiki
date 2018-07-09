@@ -11,6 +11,8 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 * [Video on Running WordPress on .NET Core](https://youtu.be/R3zHxMNzSLs)
 
 ## External resources
+* [Scott Hanselman's article #2](https://www.hanselman.com/blog/TheWholeOfWordPressCompiledToNETCoreAndANuGetPackageWithPeachPie.aspx)
+* [Scott Hanselman's article #1](https://www.hanselman.com/blog/PeachpieOpenSourcePHPCompilerToNETAndWordPressUnderASPNETCore.aspx)
 * [.NET Conf 2017 session](https://channel9.msdn.com/Events/dotnetConf/2017/T213)
 * [Microsoft Channel 9 Interview](https://channel9.msdn.com/Shows/On-NET/Peachpie)
 * [InfoWorld article](http://www.infoworld.com/article/3043974/application-development/peachpie-compiler-aims-to-bring-php-to-net.html)
@@ -27,4 +29,4 @@ For a full and regularly updated list of resources on Peachpie, please see [www.
 We regularly produce benchmarks to test the performance of Peachpie against that of PHP 7 and PHP 5.6. Please refer to [www.peachpie.io/benchmarks](http://www.peachpie.io/benchmarks) for an extensive list of microbenchmarks.
 
 ## Tutorials
-We try to create tutorials to demonstrate some major features of Peachpie as often as possible. Check out [www.peachpie.io/tutorials](http://www.peachpie.io/tutorials), where we keep an updated lists of how-tos.
+We try to create tutorials to demonstrate some major features of Peachpie as often as possible. Check out [www.peachpie.io/resources](http://www.peachpie.io/resources), where we keep an updated list of how-tos.
