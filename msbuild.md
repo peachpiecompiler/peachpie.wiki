@@ -8,7 +8,7 @@ Read the blog post about the msbuild introduction on [[http://www.peachpie.io/20
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>exe</OutputType>
-    <TargetFramework>netcoreapp2.1</TargetFramework>
+    <TargetFramework>netcoreapp2.0</TargetFramework>
   </PropertyGroup>
  
   <ItemGroup>
