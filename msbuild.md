@@ -1,5 +1,3 @@
-> This feature was introduced in Peachpie 0.6.0.
-
 MSBuild support allows to integrate Peachpie projects with build servers, Visual Studio, Visual Studio Code, Xamarin Studio and other industry standard development tools. The core functionality defines how the source files are compiled into a DLL using the cross-platform open-source `msbuild.exe` 15.0 or newer.
 
 Read the blog post about the msbuild introduction on [[http://www.peachpie.io/2017/04/msbuild-netcoreapp1-1.html]].
@@ -10,7 +8,7 @@ Read the blog post about the msbuild introduction on [[http://www.peachpie.io/20
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>exe</OutputType>
-    <TargetFramework>netcoreapp1.1</TargetFramework>
+    <TargetFramework>netcoreapp2.1</TargetFramework>
   </PropertyGroup>
  
   <ItemGroup>
@@ -24,10 +22,11 @@ Read the blog post about the msbuild introduction on [[http://www.peachpie.io/20
 </Project>
 ```
 
-The sample project file above should be saved as `project.msbuildproj`. It can be opened in Visual Studio 2017, Visual Studio Code, other IDEs or used from your favorite shell to build or run the project. Do not forget to run the `restore` task below before any further steps.
+The sample project file above should be saved as `project.msbuildproj`. It can be opened in Visual Studio 2017, Visual Studio Code, other IDEs or used from your favorite shell to build or run the project.
 
-1. `dotnet restore project.msbuildproj`
-2. `dotnet build project.msbuildproj`
+1. `dotnet build`
+
+In case you are going to open the project in Visual Studio 2017, do not forget to run the `restore` task before opening: `dotnet restore`
 
 ## Imports
 
@@ -39,7 +38,7 @@ The necessary packages are downloaded by restoring the project dependencies.
 
 ## Supported frameworks
 
-The `TargetFramework` property can target any framework compatible Peachpie-supported frameworks - `netstandard1.5`, `net46` and higher (`netcoreapp1.0`, `netcoreapp1.1`, `netstandard1.6` etc.).
+The `TargetFramework` property can target any framework compatible Peachpie-supported frameworks - `netstandard2.0`, `net46` and higher (`netcoreapp2.0`, `netcoreapp2.1`, `netstandard2.0` etc.).
 
 ## Properties
 
