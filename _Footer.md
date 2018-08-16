@@ -1,1 +1,1 @@
-Check out [PeachPie Blog](https://www.peachpie.io/blog) and [@pchpcompiler](https://twitter.com/pchpcompiler) | © 2016 - 2018
+[Peachpie.io](https://www.peachpie.io/) | © 2016 - 2018
