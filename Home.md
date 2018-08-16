@@ -4,4 +4,5 @@ PeachPie is a PHP compiler and runtime under .NET and .NET Core, implemented on 
 * [Website](https://www.peachpie.io)
 * [Twitter](https://twitter.com/pchpcompiler)
 * [Facebook](https://facebook.com/pchpcompiler)
+* [Blog](https://www.peachpie.io/blog)
 * [Resources](https://www.peachpie.io/resources)
