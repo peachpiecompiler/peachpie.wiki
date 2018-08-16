@@ -1,1 +1,1 @@
-[Peachpie.io](https://www.peachpie.io/) | © 2016 - 2018
+[PeachPie.io](https://www.peachpie.io/) | © 2016 - 2018
